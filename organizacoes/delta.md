@@ -3,7 +3,7 @@ type: company
 title: Delta
 tags: [revenda]
 uf: RS
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # Delta
 Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de entregas legais do RS (PAD, Licitacon) desde 2021. Interlocutor: [[jorge-alano]]. Ver [[alpha-delta-entregas-rs]].
@@ -13,3 +13,8 @@ Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de 
 - **Controle de Caixa** como parceiro de produto: ver [[parceiros-de-produto]].
 - JUR-4303 termo aditivo da revenda em assinatura (11/11). [[alpha-delta-entregas-rs]]
 - [[jorge-alano]] é painelista no BethaCon.
+
+## Atualização 20/11/2026
+- Três Passos: resposta ao Ofício 088/2026 enviada em 19/11 (tratar via chamado técnico); JUR-4343 encerrado. Ver [[alpha-delta-entregas-rs]].
+- Barra do Guarita entra e Novo Xingu sai da área (aditivo enviado em 16/11, aguardando assinatura).
+- Participou do Keynotes Plataforma Q3 (16/11).

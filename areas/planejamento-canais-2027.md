@@ -4,7 +4,7 @@ title: Planejamento estratégico e de receita de Canais 2027
 aliases: [plano 2027, plano de receita, plano de orçamento]
 tags: [planejamento, 2027]
 status: ativo
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # Planejamento de Canais 2027
 Plano estratégico, de receita e de orçamento da Gerência de Canais para apresentar ao CEO e à diretoria.
@@ -34,3 +34,7 @@ Plano estratégico, de receita e de orçamento da Gerência de Canais para apres
 ## Fontes
 - [[chatgpt-2026-09-16-estruturar-plano-estrategico]], [[chatgpt-2026-11-03-analise-de-planos-e-kpis]]
 - Slides (Google): plano de receita, plano de orçamento, planejamento estratégico 2027 (links na fonte de 03/11)
+
+## Atualização 20/11/2026
+- 16/11: Keynotes Plataforma Q3 com revendas abriu **formulário de sugestões para o planejamento de 2027** (prioridade para pedidos de várias revendas). [[2026-11-16-keynotes-plataforma-revendas]]
+- Entrega do orçamento 2027: segue não confirmada.

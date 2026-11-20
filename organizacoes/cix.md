@@ -4,7 +4,7 @@ title: CIX Citizen Experience
 aliases: [CIX, Cixbrasil, CIX Brasil]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # CIX Citizen Experience
 Empresa em negociação de NDA com a Betha (possível parceria).
@@ -18,3 +18,6 @@ Empresa em negociação de NDA com a Betha (possível parceria).
 
 ## Fontes
 - E-mails "RE: Betha x Cixbrasil" e "CSC • JUR-4310" (06–09/11/2026)
+
+## Atualização 20/11/2026
+- 16/11: Jurídico pergunta se segue a análise do NDA com as informações já apresentadas; aguarda devolutiva da área (JUR-4310). Sem resposta registrada.

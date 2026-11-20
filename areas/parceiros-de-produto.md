@@ -4,7 +4,7 @@ title: Programa de Parceiros de Produto
 aliases: [Parceiros de Produto, produtos de parceiros]
 tags: [parceiro-produto]
 status: ativo
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # Parceiros de Produto
 - Canais busca SaaS de terceiros para o portfólio (23 produtos na betha.store). Argumento: capilaridade, força de vendas e receita da Betha, sem o parceiro investir em time.
@@ -23,3 +23,12 @@ atualizado: 2026-11-13
 - **NDA próprio** da área: JUR-4341 em andamento (12/11). JUR-4252 (MVP com parceiro em município cliente) devolvido ao escritório parceiro (13/11).
 - **Governança de acesso a APIs**: ver [[consumo-plataforma-apis]].
 - Sexta 13/11 sem registro de capacitação semanal.
+
+## Atualização 20/11/2026
+- **[[sysdata]]** (16/11): produto de parceiro com fonte de dados apartada integrada à "Beth" ("Beth gestor" para prefeitos) e WhatsApp; modelo (fornecedor × percentual) e preço indefinidos. [[2026-11-16-sysdata]]
+- **[[quasar]]**: Itatiaia com soluções Betha até 30/11 para migração; aditivo de Jaraguá do Sul aguarda assinatura do parceiro.
+- **[[cix]]**: Jurídico (16/11) aguarda devolutiva da área para seguir com o NDA (JUR-4310). **Pendente: Giuliano decidir se segue.**
+- **[[pagsmile]]**: proposta PROP-2026-00022 sem retorno; cobrança em 16/11.
+- **eGAC** (Fortaleza Digital da Bahia, licenciamento ambiental): 17/11 sócio-administrador oferece a empresa a comprador estratégico (cita o Betha Meio Ambiente); Talita repassou "para conhecimento" (19/11). Dono do tema não definido.
+- Agenda da próxima semana: Tess AI (24/11), HUB Licitações (25/11), "NDA de Parceiro de Produto" (25/11), Equalweb (26/11).
+- Controle de Caixa (Delta): pergunta da [[debora-pamplona]] sobre criar oportunidades segue sem resposta registrada.

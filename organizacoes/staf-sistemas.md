@@ -4,7 +4,7 @@ title: Staf Sistemas
 aliases: [Staf, STAF]
 tags: [revenda]
 uf: MT/MS
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # Staf Sistemas
 Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes com experiência anterior na Bahia por outra revenda → candidata à expansão na BA em 2027 ([[expansao-staf-bahia]]). Análise de contratos e tabela específica (set/2026).
@@ -15,3 +15,7 @@ Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes c
 - **Ofício 313/STAF/2026 (JUR-4296)**: 06/11 resposta validada pelo diretor Eduardo aguardava assinatura do Giuliano; 09/11 decidiu-se não responder só o item 3 e apurar chamados de Dourados com possível violação de SLA/SLO; 10/11 revenda enviou planilha de incidentes (Dourados, Sapezal, Lucas do Rio Verde, Maracaju). Reunião de alinhamento em 16/11.
 - 13/11: alerta financeiro da Controladoria (empréstimo para pagar a Betha); análise financeira semestral no recredenciamento a partir de jan/2027.
 - **Não confirmado**: se "Staff" (descredenciada, falida) e "Staf Sistemas" são CNPJs distintos.
+
+## Atualização 20/11/2026
+- 16/11: alinhamento do Ofício 313 com Cassiano e Marcos ([[2026-11-16-alinhamento-oficio-staf-313]]). 17/11: resposta com pedido de **dilação de prazo** assinada (NoPaper) e registrada no JUR-4296. A resposta anexa também e-mail sobre o Ofício 255/STAF/2026 (contrato 216/2023, Prefeitura de Dourados/MS).
+- Participou do Keynotes Plataforma Q3 (16/11).

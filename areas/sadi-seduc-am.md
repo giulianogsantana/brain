@@ -4,7 +4,7 @@ title: SADI / SEDUC-AM
 aliases: [SADI, SEDUC]
 tags: [parceiro, contrato, AM]
 status: ativo
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 ---
 # SADI / SEDUC-AM
 Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: implantação nas escolas, aceite, faturamento e repasse.
@@ -29,3 +29,7 @@ Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: i
 - 12/11: [[talita-frederico]] informou fim da implantação: passa a faturar **só o recorrente**, com evidências mensais de operação (escolas atendidas) até o dia 5 ou 10.
 - 13/11: Wister pergunta se o faturamento de novembro segue o modelo antigo ou novo. **Sem resposta.**
 - 06/11: MRKT-596 (revisão do Manual SADI SEDUC) com comentário de andamento.
+
+## Atualização 20/11/2026
+- 16/11: Bruno Guerra (SADI) enviou levantamento de quedas de energia nas escolas: 68 interrupções longas (1.123 h, 74% causadas pelas próprias escolas, ex.: desligamento de disjuntores no fim do expediente), 266 quedas curtas, falhas da rede externa em 07, 21 e 30/10. Pede confirmar se o **Manual de Operação** foi repassado às gestões escolares. Adriano Mello encaminhou ao Danilo (PSC).
+- Pergunta do [[wister-alves]] sobre o modelo de faturamento de novembro: sem resposta registrada.

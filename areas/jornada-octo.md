@@ -3,7 +3,7 @@ type: project
 title: Jornada Octo (Octo Journey 1:1)
 tags: [octo, ecossistema]
 status: ativo
-atualizado: 2026-11-07
+atualizado: 2026-11-20
 ---
 # Jornada Octo
 Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[metodo-octo]].
@@ -12,3 +12,6 @@ Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[
 - Set/2026: DRE dos modelos com a Nara.
 - Out/2026: consultoria jurídica Esper + Octo ([[politica-parcerias-esper]]).
 - [ ] Próxima missão: não registrada no export
+
+## Atualização 20/11/2026
+- 17/11: agenda "OctoClass | Atendimento e CS via Parceiros | Erika Lopes" (participação e conteúdo: não registrados).

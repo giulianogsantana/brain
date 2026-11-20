@@ -4,7 +4,7 @@ title: Encerramento do desktop e migração para cloud
 aliases: [descontinuidade desktop]
 tags: [produto, migracao]
 status: ativo
-atualizado: 2026-11-07
+atualizado: 2026-11-20
 ---
 # Encerramento do desktop
 - Jun/2026: ~45 municípios ainda só com desktop; desligamento definido para **31/08/2026**.
@@ -14,3 +14,6 @@ atualizado: 2026-11-07
 - Caso RJ: [[custom]]/[[sigen]], decisão judicial de Japeri (14/07/2025).
 - Princípio: a responsabilidade de preparar motores de migração não pode voltar para a Betha depois da descontinuidade anunciada.
 - Fontes: [[chatgpt-2026-07-23-descontinuidade-sistemas-desktop]], [[chatgpt-2026-08-30-diretrizes-descontinuidade-desktop]], [[chatgpt-2026-07-14-e-mail-para-revendas-migracao]]
+
+## Atualização 20/11/2026
+- Caso relacionado (inferido: liberação excepcional na migração para o Cloud): **Botelhos/MG**, revenda ASI Sistemas. e-Nota Fly e Protocolo Fly bloqueados na migração (14/09); Protocolo Fly liberado por 30 dias em 13/11; 18/11 ASI pediu prorrogação. 19/11 [[ana-carla-langer]] propõe liberar até **10/01/2027** (120 dias do início do faturamento do Protocolo Cloud, 12/09/2026), mesmo critério dos demais produtos. **Aguarda de acordo do Giuliano e do [[leiz]].**
