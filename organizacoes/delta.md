@@ -3,7 +3,7 @@ type: company
 title: Delta
 tags: [revenda]
 uf: RS
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Delta
 Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de entregas legais do RS (PAD, Licitacon) desde 2021. Interlocutor: [[jorge-alano]]. Ver [[alpha-delta-entregas-rs]].
@@ -18,3 +18,8 @@ Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de 
 - Três Passos: resposta ao Ofício 088/2026 enviada em 19/11 (tratar via chamado técnico); JUR-4343 encerrado. Ver [[alpha-delta-entregas-rs]].
 - Barra do Guarita entra e Novo Xingu sai da área (aditivo enviado em 16/11, aguardando assinatura).
 - Participou do Keynotes Plataforma Q3 (16/11).
+
+## Atualização 27/11/2026
+- 23/11: JUR-4166 (contrato tríade Delta × Azteca, Meio Ambiente) encerrado: modelo tríade descontinuado pelo CEO.
+- 25/11: JUR-4313 (Controle de Caixa) aguarda responsável voltar de férias.
+- JUR-4395: contrato 01/2022 prevê reequilíbrio econômico-financeiro (reforma tributária).

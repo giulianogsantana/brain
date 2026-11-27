@@ -3,7 +3,7 @@ type: company
 title: CMM
 tags: [revenda]
 uf: MG
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # CMM
 Revenda Betha sediada em **Belo Horizonte/MG**; Pará de Minas/MG é um de seus municípios clientes. Fundador: [[sergio-cardoso]].
@@ -17,3 +17,8 @@ Revenda Betha sediada em **Belo Horizonte/MG**; Pará de Minas/MG é um de seus 
 ## Atualização 20/11/2026
 - Reembolso de repasse da PM Luz (cotação 1081/2025): R$ 36.088,43 a compensar no próximo faturamento (retificado em 18/11). Ver [[revisoes-contratuais]].
 - Participou do Keynotes Plataforma Q3 (16/11). Pedidos de 11–12/11 (Frotas, SLA de Pará de Minas): sem resposta registrada.
+
+## Atualização 27/11/2026
+- 26/11: Financeiro confirmou o desconto de **R$ 36.088,43 na nota de novembro** (PM Luz). Faturamento de dezembro antecipado para 10/12, empenhos até 08/12.
+- 27/11: [[debora-pamplona]] autorizou a passagem de **Caratinga/MG** para a CMM; [[leiz]] faz a alteração.
+- JUR-4395: contrato da CMM não prevê reequilíbrio econômico-financeiro (reforma tributária).

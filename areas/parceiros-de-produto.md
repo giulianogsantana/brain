@@ -4,7 +4,7 @@ title: Programa de Parceiros de Produto
 aliases: [Parceiros de Produto, produtos de parceiros]
 tags: [parceiro-produto]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Parceiros de Produto
 - Canais busca SaaS de terceiros para o portfólio (23 produtos na betha.store). Argumento: capilaridade, força de vendas e receita da Betha, sem o parceiro investir em time.
@@ -32,3 +32,17 @@ atualizado: 2026-11-20
 - **eGAC** (Fortaleza Digital da Bahia, licenciamento ambiental): 17/11 sócio-administrador oferece a empresa a comprador estratégico (cita o Betha Meio Ambiente); Talita repassou "para conhecimento" (19/11). Dono do tema não definido.
 - Agenda da próxima semana: Tess AI (24/11), HUB Licitações (25/11), "NDA de Parceiro de Produto" (25/11), Equalweb (26/11).
 - Controle de Caixa (Delta): pergunta da [[debora-pamplona]] sobre criar oportunidades segue sem resposta registrada.
+
+## Atualização 27/11/2026
+- **Novos produtos** ([[2026-11-23-apresentacao-legislativo-ambiental]]): Legislativo com a Poser (preço agressivo × FAI e Lei de Soft; Giuliano questiona vender pela prefeitura, já que ~90% das compras são da Câmara) e **Atividades Ambientais** (troca do parceiro Asteca). Fabio ajusta as apresentações e agenda o Comercial; continuação em 27/11.
+- **Modelo tríade** (revenda × parceiro de produto) **descontinuado** por orientação do CEO (JUR-4166 Delta × Azteca, encerrado em 23/11). Também **sem novas campanhas de vendas** (JUR-4076, 2º TA Vigilância Sanitária, Link Tecnologia): como o TA atualiza o contrato principal, Giuliano vai alinhar com o Wellington; cláusulas pedidas pelo parceiro também passam pelo CEO.
+- **[[quasar]]**: Itatiaia liberado até 31/12; TA (JUR-4412) com repasse 70/30 para novos clientes e inclusão do ARBOR; 14 municípios de SC sem previsão de implantação.
+- **Beth + WhatsApp**: 27/11 tabelas assinadas (CM-RGT-E-121 preço por mensagem, 094 ajuste da licença Beth, 078 ajuste para a [[staf-sistemas]]); CRM liberado; vender a Beth com volume de mensagens contratado. Pendência de Giuliano e [[debora-pamplona]]: cadastrar tabelas no CRM, definir estratégia e abrir chamado em Sistemas Internos; [[paloma]] dá previsão do GTM (agenda "GTM produtos parceiros" em 30/11).
+- **SporTI (Esportes Betha)**: campanha Google Ads + landing page trouxe 18 leads, 1 contrato (Capinzal/SC) e 2 em andamento (5,56%); Juliana dos Reis recomenda repetir com outros parceiros (27/11).
+- **[[govview]] (ObrasPro)**: piloto na SEDESE-MG a partir de jan/2027 aceito pela GovView (26/11); proposta à DPE-MG (24/11).
+- **DAF-987**: POPs CN-POP-U-001 (suporte por parceiros) e CN-POP-U-002 (serviços por parceiros) e fluxo aguardam **assinatura do Giuliano** (27/11).
+- **JUR-3812** (contrato de parceiro de produto | Inovação, parceiro não identificado): 26/11 parceiro propôs reciprocidade, 30 dias para regularizar, multa até 10% do contrato administrativo afetado, sem acúmulo de penalidades, só danos diretos e revisão da Cláusula 24. Ver [[clausula-24-nao-concorrencia]]. Avaliação pendente.
+- **JUR-4313** (Controle de Caixa, [[delta]]): aguarda responsável voltar de férias (25/11).
+- Ofertas recusadas/encerradas: [[getdemo]] (23/11, custo); InspX (Vigilância Sanitária, Alex Prestes, 25/11: já há parceiro).
+- Prospecção: [[2026-11-23-brasil-recicla]] (projeto inicial, não apto); [[2026-11-24-pitch-reverso-imatech]]. HUB Licitações (25/11): reunião de 5 min sobre acesso ao módulo viário e responsabilidade de atendimento (Vinícius), sem conclusão registrada.
+- Agenda: Equalweb (27/11), "GTM produtos parceiros" e "NDA de Parceiro de Produto" (30/11).

@@ -4,7 +4,7 @@ title: Encerramento do desktop e migração para cloud
 aliases: [descontinuidade desktop]
 tags: [produto, migracao]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Encerramento do desktop
 - Jun/2026: ~45 municípios ainda só com desktop; desligamento definido para **31/08/2026**.
@@ -17,3 +17,7 @@ atualizado: 2026-11-20
 
 ## Atualização 20/11/2026
 - Caso relacionado (inferido: liberação excepcional na migração para o Cloud): **Botelhos/MG**, revenda ASI Sistemas. e-Nota Fly e Protocolo Fly bloqueados na migração (14/09); Protocolo Fly liberado por 30 dias em 13/11; 18/11 ASI pediu prorrogação. 19/11 [[ana-carla-langer]] propõe liberar até **10/01/2027** (120 dias do início do faturamento do Protocolo Cloud, 12/09/2026), mesmo critério dos demais produtos. **Aguarda de acordo do Giuliano e do [[leiz]].**
+
+## Atualização 27/11/2026
+- **Botelhos**: 25/11 Giuliano deu **de acordo** na prorrogação até 10/01/2027; Ana enviou ao CEO. Aguarda parecer do [[wellington-biagio]].
+- **Boa Esperança/MG** (revenda CSM): 26/11 [[leiz]] mantém em caráter de exceção a liberação do modo consulta do desktop; exige novo termo assinado todo físico ou todo digital (Carlos Paiva, CSM).

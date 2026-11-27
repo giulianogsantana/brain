@@ -3,7 +3,7 @@ type: project
 title: Jornada Octo (Octo Journey 1:1)
 tags: [octo, ecossistema]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Jornada Octo
 Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[metodo-octo]].
@@ -15,3 +15,6 @@ Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[
 
 ## Atualização 20/11/2026
 - 17/11: agenda "OctoClass | Atendimento e CS via Parceiros | Erika Lopes" (participação e conteúdo: não registrados).
+
+## Atualização 27/11/2026
+- Agenda "Betha + Octo" em 03/12 (Nara e Juliana). Esper copiou Nara e Juliana (Octo) no e-mail de 27/11 ([[politica-parcerias-esper]]).

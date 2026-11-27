@@ -3,7 +3,7 @@ type: project
 title: Revisões contratuais de canais (diversas)
 tags: [contrato]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Revisões contratuais
 - **Contratos tríades**: 10% ou 15% para a Betha incidem sobre bruto ou líquido da recorrência revenda–entidade? (out/2026) [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]]
@@ -37,3 +37,17 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 - [ ] Decidir os 3 pontos da minuta e a estratégia de aditivos de transição (Giuliano)
 - [ ] Responder à Letícia sobre a DUE financeira semestral
 - [ ] De acordo nos pedidos de não reajuste (Projeta, Custom)
+
+## Atualização 27/11/2026
+- **DUE financeira semestral**: 27/11 Giuliano respondeu que prefere pedir documentos **só em caso de inadimplência ou risco**. [[samanta-souza]] defende semestral (auditorias e problemas de pagamento; planos de ação no portal de auditoria já preveem). [[leticia-figueredo]]: histórico de 5 anos só na 1ª rodada; periodicidade atende plano de auditoria e **pedido direto do Wellington**; sugeriu levar a divergência a ele. ⚠️ Conflita com a decisão do CEO de 13/11.
+- **JUR-4395 Reforma tributária** (24/11, [[emelli-fernandes]]): Delta e Staf preveem reequilíbrio; CSM e CMM não; contratos anteriores à LC 214/2025 têm respaldo mais forte. Comunicar todas as revendas é possível, com alinhamento prévio de Giuliano e Leiz com os donos. Ofício de reequilíbrio dos clientes diretos enviado ao escritório externo (25/11). Tema também está na pauta do [[g5-revendas]] de 01/12.
+- **Minuta de revendas**: reunião "Discussão de Minuta: Revenda" com Emelli em 30/11. Giuliano pediu (27/11) orçamento ao [[alexandre-esper]] para revisar o novo contrato; ver [[politica-parcerias-esper]].
+- **Territórios**: 27/11 Débora autorizou BW Informática/Pirondi Software (Rodrigo Cicoti) a atuar direto em **Votuporanga/SP** (Saúde) a partir de 01/12; Caratinga/MG passa para a [[cmm]].
+- **Altamira/PA** (revenda Sistemática): 26/11 supressão do Protocolo; 27/11 Victor Pisarro corrige: "não é supressão, é alteração" (sai Protocolo, entra Monitor DFE). TACs pedem faturamento retroativo (Compras desde julho, Folha desde agosto). Responsável: não definido.
+- **Status Tecnologia em Sistemas** (Edmar Santos) pediu ao Jurídico todos os contratos com a Betha; Jurídico devolveu a Canais (27/11). Responder: responsável não definido.
+- **Mata de São João** (JUR-4368, renovação): Emelli pediu que Giuliano a procure (informação divergente, 27/11).
+- Consisp (cotação 1489/2026): pedido de desconto aguarda aprovação do Giuliano no CRM (25/11).
+- Sarzedo (backup, ASISI-101976): 23/11 Giuliano disse que o [[leiz]] valida com a revenda. Sem retorno.
+- [ ] Levar a divergência da DUE financeira ao CEO (ou ceder)
+- [ ] Aprovar/recusar desconto Consisp
+- [ ] Procurar Emelli sobre Mata de São João

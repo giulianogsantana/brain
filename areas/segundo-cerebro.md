@@ -4,7 +4,7 @@ title: Segundo cérebro (este brain)
 aliases: [brain, gbrain]
 tags: [produtividade]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Segundo cérebro
 - Inspirado no gbrain (Garry Tan). Começa como pasta Markdown compatível; migra para gbrain quando a busca ficar difícil.
@@ -18,3 +18,6 @@ atualizado: 2026-11-20
 - [ ] Promover para páginas curadas os fatos das conversas ainda não mineadas a fundo (ver [[_indice-chatgpt]])
 - 2026-11-13: primeira revisão semanal automatizada executada (inbox vazio; Drive conectado mostrou só arquivos da conta pessoal).
 - 2026-11-20: segunda revisão semanal automatizada (inbox vazio; Drive conectado continua mostrando só a conta pessoal; tl;dv, Agenda e Gmail profissionais lidos).
+
+## Atualização 27/11/2026
+- 2026-11-27: terceira revisão semanal automatizada (inbox vazio; Drive conectado segue mostrando a conta pessoal, com uma pauta do G5; tl;dv, Agenda e Gmail profissionais lidos).

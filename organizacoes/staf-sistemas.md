@@ -4,7 +4,7 @@ title: Staf Sistemas
 aliases: [Staf, STAF]
 tags: [revenda]
 uf: MT/MS
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Staf Sistemas
 Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes com experiência anterior na Bahia por outra revenda → candidata à expansão na BA em 2027 ([[expansao-staf-bahia]]). Análise de contratos e tabela específica (set/2026).
@@ -19,3 +19,8 @@ Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes c
 ## Atualização 20/11/2026
 - 16/11: alinhamento do Ofício 313 com Cassiano e Marcos ([[2026-11-16-alinhamento-oficio-staf-313]]). 17/11: resposta com pedido de **dilação de prazo** assinada (NoPaper) e registrada no JUR-4296. A resposta anexa também e-mail sobre o Ofício 255/STAF/2026 (contrato 216/2023, Prefeitura de Dourados/MS).
 - Participou do Keynotes Plataforma Q3 (16/11).
+
+## Atualização 27/11/2026
+- JUR-4395 (24/11): contrato 04/2015 prevê reequilíbrio econômico-financeiro (reforma tributária).
+- 27/11: tabela CM-RGT-E-078 (ajuste da Beth para a Staf) assinada.
+- Ofício 313: nada novo na semana.

@@ -4,7 +4,7 @@ title: SADI / SEDUC-AM
 aliases: [SADI, SEDUC]
 tags: [parceiro, contrato, AM]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # SADI / SEDUC-AM
 Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: implantação nas escolas, aceite, faturamento e repasse.
@@ -33,3 +33,15 @@ Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: i
 ## Atualização 20/11/2026
 - 16/11: Bruno Guerra (SADI) enviou levantamento de quedas de energia nas escolas: 68 interrupções longas (1.123 h, 74% causadas pelas próprias escolas, ex.: desligamento de disjuntores no fim do expediente), 266 quedas curtas, falhas da rede externa em 07, 21 e 30/10. Pede confirmar se o **Manual de Operação** foi repassado às gestões escolares. Adriano Mello encaminhou ao Danilo (PSC).
 - Pergunta do [[wister-alves]] sobre o modelo de faturamento de novembro: sem resposta registrada.
+
+## Atualização 27/11/2026
+- 24/11: sem o **empenho da SEDUC para novembro** em diante, a pré-nota não sai; CEO orientou cortar o sistema se não houver empenho (Maria Luiza Buzanelo). [[debora-pamplona]]: pagamento da SEDUC previsto para a 1ª semana de dezembro; [[danilo]] fará visita presencial; pediu aguardar até 04/12 antes do bloqueio.
+- 25/11: [[wellington-biagio]]: "dar sequência à cobrança, e posteriormente a interrupção dos serviços caso o pagamento não seja efetuado". CEO decidiu **não pagar a 2ª parcela à SADI em 25/11** e pedir 10 dias de tolerância; [[leticia-figueredo]] reprogramou.
+- 26/11: reunião com [[wister-alves]] e Talita ([[2026-11-26-sadi-alinhamento]]). Por e-mail, pagamento acertado para **03/12 (prioridade) ou 07/12**. NF de novembro ainda não autorizada (sem empenho); Letícia busca alternativa com a diretoria. Giuliano lembrou internamente a Cláusula 13ª, §§7º e 8º (Betha assume o risco de inadimplência do órgão por até 90 dias) e propôs: pagar sem nova postergação, avisar o parceiro com antecedência e garantir resposta das áreas às demandas da SADI.
+- 26/11: Yvens Braun (Febracis, em nome da SADI) pediu **juros de 1% e correção (ex.: IPCA)** pelo atraso. 27/11: Giuliano respondeu que vai para análise do Jurídico e da Controladoria. Samanta: pedido ao Jurídico só por chamado no CSC.
+- 26/11: [[talita-frederico]] pediu a Lúcio Boggian (SADI) a **documentação comprobatória da manutenção** exigida pela SEDUC para os próximos empenhos (sustentação, chamados, intervenções, ocorrências), conforme modelo do relatório de outubro. Sem prazo.
+- 27/11: novo relatório de quedas de energia (16–27/11): 31 interrupções longas (239 h) em 20 escolas, 145 h numa só escola por desligamento de disjuntor; queda geral em 47 escolas em 26/11. Confirmação do repasse do **Manual de Operação** às escolas: ainda sem registro.
+- Pergunta do Wister (13/11) sobre modelo de faturamento: respondida na prática (NF de novembro depende do empenho).
+- [ ] Pagar a SADI até 03/12 (ou 07/12) — Controladoria
+- [ ] Chamado jurídico sobre juros/correção e apuração de novembro — Letícia
+- [ ] Alternativa para a NF de novembro — Letícia + diretoria

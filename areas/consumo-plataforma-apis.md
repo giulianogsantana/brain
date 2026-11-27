@@ -4,7 +4,7 @@ title: Modelo de receita por consumo da plataforma (APIs e Estúdio)
 aliases: [consumo da plataforma, cobrança de APIs, Estúdio de Aplicações, data lake]
 tags: [produto, receita, parceiros]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-27
 ---
 # Consumo da plataforma: APIs, Estúdio e governança de parceiros
 Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de parceiros aos dados.
@@ -26,3 +26,7 @@ Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de pa
 ## Atualização 20/11/2026
 - Reunião "Consumo da Plataforma - Modelos de Cobrança" remarcada para **23/11, 11h**; [[samanta-souza]] (Jurídico) recusou o convite (17/11).
 - Sysdata (16/11): cobrança de mensagens de WhatsApp entraria na nova tabela de preços da Beth; Talita revisa a tabela do próximo ano. [[2026-11-16-sysdata]]
+
+## Atualização 27/11/2026
+- Reunião "Consumo da Plataforma - Modelos de Cobrança" aparece na agenda em **30/11, 14h** (não houve registro em 23/11; remarcada, inferido).
+- Beth + WhatsApp: tabelas de preço por mensagem assinadas em 27/11 (ver [[parceiros-de-produto]]). SI-7619: obrigatoriedade do Pacote de Mensagens no CRM removida em 25/11 até a divulgação; reativar quando avisado.

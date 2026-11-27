@@ -4,7 +4,7 @@ title: Getdemo
 aliases: [GetDemo]
 tags: [fornecedor]
 uf: 
-atualizado: 2026-11-13
+atualizado: 2026-11-27
 ---
 # Getdemo
 Fornecedor de demos interativas e guias in-app avaliado para treinar colaboradores e parceiros (pós-venda).
@@ -17,3 +17,6 @@ Fornecedor de demos interativas e guias in-app avaliado para treinar colaborador
 
 ## Fontes
 - tl;dv 11/11/2026; e-mail "[Próximos Passos] Getdemo - Betha Sistemas" (11/11/2026)
+
+## Atualização 27/11/2026
+- 23/11/2026: Giuliano recusou a proposta (custo e redução de orçamento; mensalidade quase igual ao que paga por ano pela Synthesia, e a ferramenta atual atende). Encerrado.
