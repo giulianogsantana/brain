@@ -4,7 +4,7 @@ title: SADI / SEDUC-AM
 aliases: [SADI, SEDUC]
 tags: [parceiro, contrato, AM]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # SADI / SEDUC-AM
 Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: implantação nas escolas, aceite, faturamento e repasse.
@@ -44,4 +44,14 @@ Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: i
 - Pergunta do Wister (13/11) sobre modelo de faturamento: respondida na prática (NF de novembro depende do empenho).
 - [ ] Pagar a SADI até 03/12 (ou 07/12) — Controladoria
 - [ ] Chamado jurídico sobre juros/correção e apuração de novembro — Letícia
+- [ ] Alternativa para a NF de novembro — Letícia + diretoria
+
+## Atualização 04/12/2026
+- 27/11: Giuliano respondeu ao Yvens ([[yvens-braun]]) que Jurídico e Controladoria avaliam os encargos. 02/12: [[leticia-figueredo]] respondeu que o Contrato nº 03/2026 não prevê multa, juros ou correção e a data foi acordada. 03/12: Yvens contestou (contrato obriga a Betha a pagar mesmo sem receber da SEDUC; flexibilizar não é renunciar) e pediu "alternativa equilibrada".
+- JUR-4439 (03/12): Jurídico confirma que a Cláusula 13ª, §7º obriga a Betha a pagar mesmo sem pagamento do ente (risco por até 90 dias); a falta de recebimento não justifica o atraso. **Aceitar ou não juros/multa é decisão das áreas.**
+- Pagamento à SADI (03/12 ou 07/12): **realização não confirmada** nos e-mails lidos. NF de novembro segue sem empenho.
+- 27/11: novo levantamento de quedas de energia (16–27/11) encaminhado por Adriano Mello ao Giuliano: 8 escolas desligam disjuntores diariamente 15h40–17h; 31 interrupções longas (239 h, 20 escolas; 145 h na E.E. Arthur Virgílio Filho); 74 quedas curtas; queda geral em 47 escolas em 26/11.
+- 01/12: Lúcio Boggian (SADI) mandou minuta de comunicado técnico à SEDUC (câmeras cobertas após eleições e ENEM, dados irrecuperáveis; DVRs/NVRs desligados; lacunas nos indicadores). Talita defende comunicação formal; Maria Luiza Buzanelo e Vitória Salvaro conduzem.
+- [ ] Decidir resposta à cobrança de encargos da SADI (Giuliano + Controladoria) — Yvens aguarda desde 03/12
+- [ ] Confirmar pagamento à SADI até 07/12
 - [ ] Alternativa para a NF de novembro — Letícia + diretoria

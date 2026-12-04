@@ -4,7 +4,7 @@ title: Planejamento estratégico e de receita de Canais 2027
 aliases: [plano 2027, plano de receita, plano de orçamento]
 tags: [planejamento, 2027]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-12-04
 ---
 # Planejamento de Canais 2027
 Plano estratégico, de receita e de orçamento da Gerência de Canais para apresentar ao CEO e à diretoria.
@@ -37,4 +37,11 @@ Plano estratégico, de receita e de orçamento da Gerência de Canais para apres
 
 ## Atualização 20/11/2026
 - 16/11: Keynotes Plataforma Q3 com revendas abriu **formulário de sugestões para o planejamento de 2027** (prioridade para pedidos de várias revendas). [[2026-11-16-keynotes-plataforma-revendas]]
+- Entrega do orçamento 2027: segue não confirmada.
+
+## Atualização 04/12/2026
+- 01/12: Reunião G5 em BH ([[2026-12-01-g5-belo-horizonte]]); gravação falhou, conteúdo não confirmado. Giuliano estrutura a figura do **parceiro que só busca oportunidades** (comissão por 12 meses após a implantação).
+- 03/12 (Octo, relato do Giuliano): **sem meta de faturamento de parceiros de produto para a equipe** (Wellington); grandes contas definidas por complexidade de projeto; metas das revendas com evidências de trabalho comercial; "orçamento seguirá igual, crescimento de 10% este ano para 30% no próximo". ⚠️ **Contradição**: a diretriz registrada aqui é +35% de receita bruta.
+- 09/12, 14h–18h: "Alinhamento Time Canais 2027" (convite do Giuliano). 04/12 [[leiz]] pediu alterar: a Tati pediu o dia 16 para a agenda com as revendas (se é para mover para 16 ou se há conflito: não claro).
+- 08/12: "Alinhamento Oportunidades 2027 - Estadual x PP e Revendas" (aguarda confirmação da equipe do Giuliano). 07/12: "Definições sobre o Portfólio de Soluções" (tabela de preços com nova segmentação). 11/12: kick-off do Projeto Data Driven e BethaDay.
 - Entrega do orçamento 2027: segue não confirmada.

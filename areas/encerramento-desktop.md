@@ -4,7 +4,7 @@ title: Encerramento do desktop e migração para cloud
 aliases: [descontinuidade desktop]
 tags: [produto, migracao]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Encerramento do desktop
 - Jun/2026: ~45 municípios ainda só com desktop; desligamento definido para **31/08/2026**.
@@ -21,3 +21,7 @@ atualizado: 2026-11-27
 ## Atualização 27/11/2026
 - **Botelhos**: 25/11 Giuliano deu **de acordo** na prorrogação até 10/01/2027; Ana enviou ao CEO. Aguarda parecer do [[wellington-biagio]].
 - **Boa Esperança/MG** (revenda CSM): 26/11 [[leiz]] mantém em caráter de exceção a liberação do modo consulta do desktop; exige novo termo assinado todo físico ou todo digital (Carlos Paiva, CSM).
+
+## Atualização 04/12/2026
+- **Botelhos**: 03/12 [[ana-carla-langer]] corrigiu o prazo da prorrogação do Protocolo Fly para **31/12/2026** (alinhado por Giuliano com o Wellington; antes: 10/01/2027). Segue aguardando parecer do [[wellington-biagio]].
+- **Caetanos/BA**: pedido de restauração de backup de 2014 do sistema desktop SAPO negado (descontinuado; conta excluída em 2017). Ver [[revisoes-contratuais]].

@@ -4,7 +4,7 @@ title: Alpha / Delta: entregas legais do RS
 aliases: [aditivo Delta, artefatos RS]
 tags: [contrato, RS]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-12-04
 ---
 # Alpha / Delta: entregas legais do RS
 - Necessidade: a [[alpha]] precisa dos artefatos de entregas legais do RS (PAD, Licitacon) que pertencem à [[delta]] desde 2021.
@@ -17,3 +17,7 @@ atualizado: 2026-11-20
 - **Três Passos (JUR-4343)**: 18/11 orientação técnica de responder pedindo que a revenda abra **chamado técnico**; Cleber Vieira apoia a resposta; 19/11 ofício validado por técnico e Canais, enviado à Delta, chamado encerrado. Resolução das ocorrências em si: não confirmada.
 - **Barra do Guarita/RS**: Delta venceu o certame (04/11); termo aditivo incluindo Barra do Guarita e excluindo Novo Xingu enviado para assinatura em 16/11 por [[ana-carla-langer]]; falta a assinatura do [[jorge-alano]]. (Decisão do Giuliano de 06/08: 90 dias na área da revenda e troca por outro município se vencer.)
 - Se o JUR-4303 (aditivo de 11/11) é o de artefatos do RS: segue não confirmado.
+
+## Atualização 04/12/2026
+- **Barra do Guarita**: 04/12 cotação 1365/2026 com pedido de desconto aguarda aprovação do Giuliano no CRM. Assinatura do aditivo pelo [[jorge-alano]]: não confirmada.
+- JUR-4036 (aditivo revenda Delta) solucionado em 01/12; se é o aditivo de artefatos do RS: não confirmado.

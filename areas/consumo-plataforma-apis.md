@@ -4,7 +4,7 @@ title: Modelo de receita por consumo da plataforma (APIs e Estúdio)
 aliases: [consumo da plataforma, cobrança de APIs, Estúdio de Aplicações, data lake]
 tags: [produto, receita, parceiros]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Consumo da plataforma: APIs, Estúdio e governança de parceiros
 Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de parceiros aos dados.
@@ -30,3 +30,12 @@ Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de pa
 ## Atualização 27/11/2026
 - Reunião "Consumo da Plataforma - Modelos de Cobrança" aparece na agenda em **30/11, 14h** (não houve registro em 23/11; remarcada, inferido).
 - Beth + WhatsApp: tabelas de preço por mensagem assinadas em 27/11 (ver [[parceiros-de-produto]]). SI-7619: obrigatoriedade do Pacote de Mensagens no CRM removida em 25/11 até a divulgação; reativar quando avisado.
+
+## Atualização 04/12/2026
+- 03/12: reunião "Consumo da Plataforma - Modelos de Cobrança" ([[2026-12-03-consumo-plataforma-cobranca]]). **Decidido**: cobrança por **faixas de consumo** (não mensalidade fixa), dirigida ao **município** (controlador dos dados; plataforma como operadora); cobrar uso antes de novos pacotes; **prazo para a precificação: 31/12/2026**. Softplan = 80–90% do consumo; custo de infraestrutura não cobrado > R$ 1 mil/mês; interesse de SPC e Boa Vista nos dados.
+- Origem: apontamento nº 19 da auditoria (ausência de padronização do modelo de cobrança), segundo o convite de 08/12.
+- Beth/WhatsApp: 01/12 [[ana-carla-langer]] criou a "Tabela - Pacote de Mensagens" (progressão simples; faixas de 2 mil a 100 mil mensagens/mês citadas na thread). Soluções Internas: não precisa de chamado, pois o ente escolhe comprar da Meta ou pela Betha. 03/12 [[leiz]] reforçou o pedido de validação; MRKT-744 (lançamento) com a [[paloma]].
+- Agenda: 08/12, 13h30, "Consumo da Plataforma - Studio Aplicação (Dados de Consumo)".
+- [ ] [[klaus-boeing]]: dados de consumo para 08/12
+- [ ] Giuliano: apresentar a precificação ao [[wellington-biagio]] (até 31/12)
+- [ ] Giuliano/Débora: validar a regra de compra direta da Meta e o cadastro das tabelas no CRM (pedido de 27/11)

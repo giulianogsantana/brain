@@ -3,7 +3,7 @@ type: project
 title: Jornada Octo (Octo Journey 1:1)
 tags: [octo, ecossistema]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Jornada Octo
 Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[metodo-octo]].
@@ -18,3 +18,8 @@ Acompanhamento individual com o [[ecossistema-octo]]. Método e entregáveis: [[
 
 ## Atualização 27/11/2026
 - Agenda "Betha + Octo" em 03/12 (Nara e Juliana). Esper copiou Nara e Juliana (Octo) no e-mail de 27/11 ([[politica-parcerias-esper]]).
+
+## Atualização 04/12/2026
+- 03/12: reunião "Betha + Octo" ([[2026-12-03-betha-octo]]). Proposta de **4 sprints de ~6 semanas** (1ª: programa de Finder; 2ª: insights de revenda, programa, contrato e incentivos). Nara envia proposta com entregáveis fechados e revisa o contrato de revenda; Giuliano analisa orçamento e leva a proposta ao Wellington. Dia presencial de ecossistema em jan/2027.
+- [ ] Enviar contrato de revenda à Nara (Giuliano)
+- [ ] Levar proposta Octo ao Wellington (Giuliano)

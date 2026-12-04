@@ -4,7 +4,7 @@ title: Expansão nacional e novas revendas
 aliases: [prospecção de revendas, novas revendas]
 tags: [expansao, revendas, 2027]
 status: ativo
-atualizado: 2026-11-07
+atualizado: 2026-12-04
 ---
 # Expansão de revendas
 Reestruturar o modelo de revendas, expandir as atuais e abrir novas. "Temos um espaço muito grande no Brasil."
@@ -22,3 +22,6 @@ Reestruturar o modelo de revendas, expandir as atuais e abrir novas. "Temos um e
 
 ## Fontes
 - [[chatgpt-2026-10-27-expansao-revendas]], [[chatgpt-2026-07-28-busca-de-empresas-pipedrive]]
+
+## Atualização 04/12/2026
+- Agenda 08/12/2026: "Alinhamento Oportunidades 2027 - Estadual x PP e Revendas" (aguarda confirmação da equipe do Giuliano). Sem outro fato novo na semana.

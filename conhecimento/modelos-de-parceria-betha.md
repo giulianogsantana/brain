@@ -3,7 +3,7 @@ type: concept
 title: Modelos de parceria da Betha
 aliases: [modelos comerciais, RVA, revendas, parceiro de negócio, grandes contas, pequenas contas, parceiro de produto, parceiro de serviço, finders]
 tags: [betha, canais, framework]
-atualizado: 2026-11-07
+atualizado: 2026-12-04
 ---
 # Modelos de parceria da Betha
 
@@ -51,3 +51,7 @@ Em estruturação. Para 2027, Canais faz só a governança de credenciamento; ca
 
 ## Fontes
 - [[chatgpt-2026-06-22-ecossitema-octo-modelagem-de-canais]], [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]], [[chatgpt-2026-11-03-analise-de-planos-e-kpis]]
+
+## Atualização 04/12/2026
+- **Finder (dez/2026)**: Giuliano estrutura um parceiro que só indica oportunidades (não negocia na prefeitura), com comissão por **12 meses** após a implantação; pode indicar à Betha ou à revenda ([[2026-12-01-g5-belo-horizonte]]). Em 03/12 relatou que o **Wellington não quer mais o modelo atual de Finder para a equipe** ([[2026-12-03-betha-octo]]). ⚠️ Revisar o alinhamento de jun/2026 acima.
+- **Grandes contas** passam a ser definidas por **complexidade de projeto**, não por habitantes (relato de 03/12/2026).

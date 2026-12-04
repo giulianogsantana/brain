@@ -4,7 +4,7 @@ title: Quasar
 aliases: [Parceiro Quasar]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Quasar
 Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha em municípios (inferido pelo caso Itatiaia).
@@ -24,3 +24,8 @@ Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha e
 - **JUR-3767 → JUR-4412 (TA)**: 25/11 fluxo cancelado para incluir o produto **ARBOR** (Itatiaia/RJ) e repasse recorrente **70% parceiro / 30% Betha** para novos clientes a partir da assinatura (contratos vigentes mantêm 50/40/10, segundo reunião de 23/11). 27/11 Jurídico: "estamos a meses aguardando"; quer mandar já o **distrato do contrato 10/2023**. **Pendente: Giuliano e Talita validarem a minuta.**
 - **Implantações pendentes**: 25/11 Lucas Guimarães (Quasar) cobrou cronograma de 14 municípios de SC contratados sem previsão (R$ 44.127,75 em mensalidades e R$ 56.753,21 em serviços). Juliana dos Reis verifica com o Comercial.
 - Jaraguá do Sul: OS a ser assinada em 20/12/2026; prazos contam a partir daí (24/11).
+
+## Atualização 04/12/2026
+- 30/11: Quasar **em processo de aquisição** (preocupação com retornos e conflito de produtos) ([[2026-11-30-gtm-produtos-parceiros]]).
+- Itatiaia (30/11, Talita): 2019–2025 migrados; 2 anos restantes previstos para 02/12; ambiente até 31/12.
+- JUR-4412: 02/12 documento atualizado no chamado; validação do Giuliano/Talita segue pendente.

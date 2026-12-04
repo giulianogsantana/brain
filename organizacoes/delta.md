@@ -3,7 +3,7 @@ type: company
 title: Delta
 tags: [revenda]
 uf: RS
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Delta
 Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de entregas legais do RS (PAD, Licitacon) desde 2021. Interlocutor: [[jorge-alano]]. Ver [[alpha-delta-entregas-rs]].
@@ -23,3 +23,8 @@ Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de 
 - 23/11: JUR-4166 (contrato tríade Delta × Azteca, Meio Ambiente) encerrado: modelo tríade descontinuado pelo CEO.
 - 25/11: JUR-4313 (Controle de Caixa) aguarda responsável voltar de férias.
 - JUR-4395: contrato 01/2022 prevê reequilíbrio econômico-financeiro (reforma tributária).
+
+## Atualização 04/12/2026
+- JUR-4313 (Controle de Caixa): due diligence concluída em 01/12; minuta aguarda validação do Giuliano (número do contrato e testemunha). Controle de Caixa fica fora do portfólio geral (30/11).
+- Faturamento: NF de R$ 377.000,00 adiada para 02/01/2027 a pedido de Lauri Ludwig, com ata de reconhecimento de receita (Letícia, 03/12).
+- JUR-4036 (aditivo) solucionado em 01/12. Barra do Guarita: cotação 1365/2026 com desconto aguarda aprovação (04/12).

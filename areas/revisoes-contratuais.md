@@ -3,7 +3,7 @@ type: project
 title: Revisões contratuais de canais (diversas)
 tags: [contrato]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Revisões contratuais
 - **Contratos tríades**: 10% ou 15% para a Betha incidem sobre bruto ou líquido da recorrência revenda–entidade? (out/2026) [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]]
@@ -51,3 +51,22 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 - [ ] Levar a divergência da DUE financeira ao CEO (ou ceder)
 - [ ] Aprovar/recusar desconto Consisp
 - [ ] Procurar Emelli sobre Mata de São João
+
+## Atualização 04/12/2026
+- **DUE financeira semestral**: 30/11 Giuliano aceitou ("Ok, vamos seguir") após registrar discordância; histórico de 5 anos só na 1ª rodada. Canais pede documentos jurídicos e financeiros no próximo recredenciamento e abre os chamados. Conflito com a decisão do CEO de 13/11: **resolvido**.
+- **Revenda [[solucao-mg]] — JUR-4414** (01/12): viável extinguir o 2º TA e parar os repasses a partir de **28/12/2026**, por distrato; recomenda notificação extrajudicial e registrar por escrito eventual recusa da revenda em assumir a contratação emergencial (Timóteo). **Pendente**: estratégia e prazo de comunicação à revenda antes de 28/12.
+- **[[agmr]] — JUR-4427** (02/12): minuta de **distrato/descredenciamento** para validação; ajustar a qualificação da testemunha da AGMR.
+- **Status Tecnologia — JUR-4462** (03/12): declaração de **exclusividade temporária por 6 meses** emitida (alinhada pessoalmente com Giuliano) e enviada à [[lauana-silva]].
+- **[[target]] — JUR-4142** (Varginha/MG): contrato com a Target finalizado; prefeitura enviou aditivo com as horas da Target; Jurídico cobra a Débora "desde setembro".
+- **[[delta]]**: JUR-4036 (aditivo) marcado como solucionado em 01/12 (aceite ou fechamento automático ~06/12). Faturamento: Delta pediu faturar NF de **R$ 377.000,00 em 02/01/2027**; 03/12 Letícia liberou a exceção mediante **ata de reconhecimento de receita**; Ana Langer conduz.
+- **Sispel — JUR-3878**: solucionado em 01/12 (aceite ou fechamento automático ~06/12).
+- **Caetanos/BA — JUR-4441**: defesa do ex-prefeito pediu restaurar backup de 2014 do SAPO; 02/12 resposta institucional (sem vínculo; revenda Staf Tecnologia descredenciada desde 2024; sem custódia da base; LGPD).
+- **Itaguaçu da Bahia — JUR-4446**: licitação nova, sessão em **07/12**; Jurídico perguntou ao Giuliano se participa pela Revenda Staf; chamado encerrado em 02/12 "conforme determinação comercial" (conteúdo não visto).
+- **Altamira/PA**: 01/12 Maria Luiza Buzanelo concluiu que a TAC só autoriza faturamento a partir de 28/08/2026; sem retroação.
+- **Votuporanga/SP**: transferência de área para a revenda BW concluída (01/12, Ana).
+- **Barra do Guarita**: cotação 1365/2026 com desconto aguarda aprovação do Giuliano no CRM (04/12).
+- 30/11: "Discussão de Minuta: Revenda" com Emelli (conteúdo não registrado).
+- [ ] Comunicação à Revenda Solução antes de 28/12
+- [ ] Validar distrato AGMR (JUR-4427)
+- [ ] Aprovar/recusar descontos Barra do Guarita e Consisp no CRM
+- [ ] Aceitar/recusar JUR-4036 e JUR-3878 até ~06/12

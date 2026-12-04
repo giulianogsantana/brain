@@ -4,7 +4,7 @@ title: Programa de Parceiros de Produto
 aliases: [Parceiros de Produto, produtos de parceiros]
 tags: [parceiro-produto]
 status: ativo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 ---
 # Parceiros de Produto
 - Canais busca SaaS de terceiros para o portfólio (23 produtos na betha.store). Argumento: capilaridade, força de vendas e receita da Betha, sem o parceiro investir em time.
@@ -46,3 +46,19 @@ atualizado: 2026-11-27
 - Ofertas recusadas/encerradas: [[getdemo]] (23/11, custo); InspX (Vigilância Sanitária, Alex Prestes, 25/11: já há parceiro).
 - Prospecção: [[2026-11-23-brasil-recicla]] (projeto inicial, não apto); [[2026-11-24-pitch-reverso-imatech]]. HUB Licitações (25/11): reunião de 5 min sobre acesso ao módulo viário e responsabilidade de atendimento (Vinícius), sem conclusão registrada.
 - Agenda: Equalweb (27/11), "GTM produtos parceiros" e "NDA de Parceiro de Produto" (30/11).
+
+## Atualização 04/12/2026
+- **GTM** ([[2026-11-30-gtm-produtos-parceiros]]): unificar o GTM de parceiros com o da base (com a Duda); comunicar soluções/ecossistemas e macrossistemas; Controle de Caixa fora do portfólio geral; nome "produtos de parceiros" tende a sair; [[quasar]] em processo de aquisição (risco de conflito).
+- **Sem meta de faturamento de parceiros de produto para a equipe** (Wellington, relatado em [[2026-12-03-betha-octo]]).
+- **Controle de Caixa ([[delta]]) — JUR-4313**: 01/12 termo de LGPD anexado, due diligence concluída; minuta enviada para validação. **Pendente do Giuliano**: validar, informar número do contrato (gestão de contratos 2026) e testemunha da Delta.
+- **[[quasar]] — JUR-4412 (TA)**: 02/12 "informações incluídas do documento" no chamado; validar a minuta segue pendente. Itatiaia: históricos 2019–2025 migrados, 2 anos restantes previstos para 02/12; ambiente liberado até 31/12 (Talita, 30/11).
+- **NDA próprio (JUR-4341)**: reunião de 03/12 remarcada; agenda "NDA de Parceiro de Produto" em 10/12, 11h.
+- **DAF-800** (liberação de produtos para uso próprio de revendas e parceiros): 02/12 só faltam assinaturas da Débora e do CEO.
+- **[[geosimples]]**: 03/12 Giuliano decidiu cancelar a permissão de integração sem aprovação para novas contratações e manter as existentes; ajustes de leiaute até 31/12.
+- **Novos candidatos**: [[equalweb]] (27/11, acessibilidade; próximo encontro a agendar), [[hub-licitacoes]] (due diligence recebida em 04/12), [[pontogov]] (30/11, pedido de Grandes Contas, sem resposta), [[franchi]] (minuta enviada em 02/12). Serpro (03/12): Inovação Aberta **recusou** a proposta DD-2026-000129 (desalinhamento estratégico; sugere Loja Serpro, chamamentos, Serpro Ventures). JUR-4073 NDA Integrativa (Procuradoria) encerrado em 01/12, com o [[fabio-canabarro]].
+- **Teresina/PI** (04/12): Rodrigo Valle (Grandes Contas) pediu aos parceiros autorização de desconto: BI (Aderência) por R$ 60 mil e GOV Digital por R$ 40 mil, sem implantação. Giuliano em cópia.
+- 03/12: agenda "Lançamento de Produtos parceiros - Legislativo, Serviços Rurais, Procuradoria e Ambiental" (sem registro de conteúdo).
+- Agenda da próxima semana: Tess AI, SAGP (parceria de serviço) e Eccosave (07/12); "Substituição Saúde Domiciliar pelo APP Saúde" (08/12); NDA de Parceiro de Produto (10/12).
+- [ ] Validar minuta JUR-4313 (Delta) com número e testemunha
+- [ ] Analisar due diligence da HUB
+- [ ] Responder Rafael Cruz sobre a PontoGov
