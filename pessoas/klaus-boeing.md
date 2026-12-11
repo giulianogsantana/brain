@@ -5,7 +5,7 @@ aliases: [Klaus]
 tags: [betha, plataforma]
 organizacao: "[[betha-sistemas]]"
 cargo: não confirmado (plataforma / data lake)
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Klaus Boeing
 Responsável técnico pelo data lake e pelos dados de consumo da plataforma Betha (cargo não confirmado).
@@ -19,3 +19,6 @@ Responsável técnico pelo data lake e pelos dados de consumo da plataforma Beth
 
 ## Relações
 - [[consumo-plataforma-apis]]
+
+## Atualização 11/12/2026
+- 07/12/2026: assume triagem e roadmap trimestral de melhorias para revendas ([[2026-12-07-melhorias-e-revendas]]). 08/12: apresentou dados de consumo ([[2026-12-08-consumo-plataforma-studio]]).

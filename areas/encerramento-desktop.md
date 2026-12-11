@@ -4,7 +4,7 @@ title: Encerramento do desktop e migração para cloud
 aliases: [descontinuidade desktop]
 tags: [produto, migracao]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Encerramento do desktop
 - Jun/2026: ~45 municípios ainda só com desktop; desligamento definido para **31/08/2026**.
@@ -25,3 +25,8 @@ atualizado: 2026-12-04
 ## Atualização 04/12/2026
 - **Botelhos**: 03/12 [[ana-carla-langer]] corrigiu o prazo da prorrogação do Protocolo Fly para **31/12/2026** (alinhado por Giuliano com o Wellington; antes: 10/01/2027). Segue aguardando parecer do [[wellington-biagio]].
 - **Caetanos/BA**: pedido de restauração de backup de 2014 do sistema desktop SAPO negado (descontinuado; conta excluída em 2017). Ver [[revisoes-contratuais]].
+
+## Atualização 11/12/2026
+- **Cruzeiro do Sul e Feijó/AC ([[status-tecnologia]])**: 07/12 a revenda pediu manter Desktop e ArqJobs até 10/01/2027 (Cruzeiro do Sul, migração a partir de 28/12) e Feijó até formalizar a licitação; **08/12 [[leiz]] negou** pela diretriz da Diretoria: Desktop **descontinuado em 31/12/2026, sem prorrogação**; depois, só migração sem ArqJobs.
+- Botelhos (31/12) e Boa Esperança (modo consulta em exceção): sem fato novo; parecer do CEO sobre Botelhos não registrado. Possível tensão entre "sem prorrogação" e a exceção de Boa Esperança (inferido).
+- 07/12: pedido de migração do histórico de vacinas do Saúde Fly para o Saúde Cloud (Victor Pereira) — conteúdo não lido.

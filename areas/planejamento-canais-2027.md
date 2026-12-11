@@ -4,7 +4,7 @@ title: Planejamento estratégico e de receita de Canais 2027
 aliases: [plano 2027, plano de receita, plano de orçamento]
 tags: [planejamento, 2027]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Planejamento de Canais 2027
 Plano estratégico, de receita e de orçamento da Gerência de Canais para apresentar ao CEO e à diretoria.
@@ -45,3 +45,17 @@ Plano estratégico, de receita e de orçamento da Gerência de Canais para apres
 - 09/12, 14h–18h: "Alinhamento Time Canais 2027" (convite do Giuliano). 04/12 [[leiz]] pediu alterar: a Tati pediu o dia 16 para a agenda com as revendas (se é para mover para 16 ou se há conflito: não claro).
 - 08/12: "Alinhamento Oportunidades 2027 - Estadual x PP e Revendas" (aguarda confirmação da equipe do Giuliano). 07/12: "Definições sobre o Portfólio de Soluções" (tabela de preços com nova segmentação). 11/12: kick-off do Projeto Data Driven e BethaDay.
 - Entrega do orçamento 2027: segue não confirmada.
+
+## Atualização 11/12/2026
+- **Regra de área (Rondonópolis/MT)**, 10–11/12: [[debora-pamplona]] negou atuação da [[staf-sistemas]] (tratativas diretas). Giuliano: liberação de área "não pode ficar na mão do comercial"; preferência de quem tem relacionamento com evidência. Débora: combinado com o Wellington que a prioridade é **sempre da venda direta**. [[leiz]]: no G5 o Wellington tratou que revendas atuam onde têm relacionamento; CRM sem atividade desde 2025. ⚠️ **Contradição a levar ao CEO.**
+- Melhorias das revendas ([[2026-12-07-melhorias-e-revendas]]): canal trimestral de priorização; sugestões × negativas.
+- Projeto Data Driven ([[2026-12-11-kickoff-data-driven]]): Giuliano indica o multiplicador de Canais até 15/12.
+- Portfólio de Soluções: comentários até 16/12; agenda com o CEO em 17/12 (e-mail da [[eduarda-mondardo]], 08/12).
+- Conexidades 2027: 10/12 [[paloma]] recomenda a Betha não participar (sem oportunidades no CRM; regra de ROI 10:1) e pede a avaliação do Giuliano pela ótica do canal. 08/12 Giuliano pediu às revendas (via Leiz e Lauana) registrar as oportunidades.
+- Agendas da semana sem gravação: "Ajuste no plano de receita" (07/12), "Definições sobre o Portfólio" (07/12), "Alinhamento Oportunidades 2027" e "Parceiros para Revenda" (08/12), "Alinhamento Time Canais 2027" (10/12, 13h30). Conteúdo não registrado.
+- 07/12: alinhamento pré-BethaDay (BethaDay em 11/12, blocos de até 15 min por área).
+- Contradição de meta (+35% × "10% → 30%") e orçamento 2027: sem fato novo.
+- [ ] Indicar multiplicador Data Driven (15/12)
+- [ ] Comentar o Portfólio de Soluções (16/12)
+- [ ] Responder à Paloma sobre Conexidades 2027
+- [ ] Alinhar com Débora/CEO a regra de área venda direta × revenda

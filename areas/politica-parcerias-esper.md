@@ -3,7 +3,7 @@ type: project
 title: Revisão da política de parcerias (Esper + Betha + Octo)
 tags: [juridico, politica]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Política de parcerias: consultoria jurídica
 - Reunião "Esper + Betha + Octo [jurídico]" e proposta por e-mail ([[alexandre-esper]], out/2026).
@@ -24,3 +24,6 @@ atualizado: 2026-12-04
 - [x] Pedir o NDA padrão ao Jurídico (03/12)
 - [ ] Enviar NDA ao Esper, testemunha e assinaturas (Giuliano)
 - [ ] Depois do NDA: enviar minuta do contrato de revendas para orçamento
+
+## Atualização 11/12/2026
+- 09/12: JUR-4436 (NDA Esper) com pesquisa de satisfação enviada (chamado concluído: inferido). Assinaturas e envio da minuta para orçamento: sem registro.

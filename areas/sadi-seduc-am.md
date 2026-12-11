@@ -4,7 +4,7 @@ title: SADI / SEDUC-AM
 aliases: [SADI, SEDUC]
 tags: [parceiro, contrato, AM]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # SADI / SEDUC-AM
 Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: implantação nas escolas, aceite, faturamento e repasse.
@@ -55,3 +55,12 @@ Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: i
 - [ ] Decidir resposta à cobrança de encargos da SADI (Giuliano + Controladoria) — Yvens aguarda desde 03/12
 - [ ] Confirmar pagamento à SADI até 07/12
 - [ ] Alternativa para a NF de novembro — Letícia + diretoria
+
+## Atualização 11/12/2026
+- 07/12: por decisão do CEO (manhã de 07/12, comunicada por Maria Luiza Buzanelo), a SADI foi **paga em 07/12**; [[leticia-figueredo]] confirmou com comprovante.
+- 08/12: Letícia manteve **sem juros, multa ou correção**. [[yvens-braun]]: "Ciente… também iremos seguir o instrumento contratual" (sinal de endurecimento da SADI: inferido).
+- Empenho de novembro da SEDUC: sem atualização nos e-mails. Alternativa para a NF da SADI (pedido de 26/11): sem resposta registrada.
+- [x] Confirmar pagamento à SADI até 07/12 (pago em 07/12)
+- [x] Resposta à cobrança de encargos (Controladoria: sem encargos, 08/12)
+- [ ] Alternativa para a NF de novembro — Letícia + diretoria
+- [ ] Acompanhar reação da SADI ("seguir o instrumento contratual")

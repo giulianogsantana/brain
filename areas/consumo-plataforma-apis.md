@@ -4,7 +4,7 @@ title: Modelo de receita por consumo da plataforma (APIs e Estúdio)
 aliases: [consumo da plataforma, cobrança de APIs, Estúdio de Aplicações, data lake]
 tags: [produto, receita, parceiros]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Consumo da plataforma: APIs, Estúdio e governança de parceiros
 Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de parceiros aos dados.
@@ -39,3 +39,11 @@ Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de pa
 - [ ] [[klaus-boeing]]: dados de consumo para 08/12
 - [ ] Giuliano: apresentar a precificação ao [[wellington-biagio]] (até 31/12)
 - [ ] Giuliano/Débora: validar a regra de compra direta da Meta e o cadastro das tabelas no CRM (pedido de 27/11)
+
+## Atualização 11/12/2026
+- 08/12: reunião com dados de consumo ([[2026-12-08-consumo-plataforma-studio]]): conta WS concentra a maioria dos clientes; direção de **pacotes independentes** (interface × APIs), **starter simbólico até 100 mil requisições**, cobrança acompanhando o crescimento; app com identidade Betha é outro produto. Pendências: pesquisa de mercado e delimitar quantitativos.
+- 09/12: permissão de integração sem aprovação retirada da [[geosimples]] (AP-11947; liberações existentes mantidas). Adler Cachuba listou a mesma exceção em Delta, FAEE, Seven Stations e Alcance Tecnologia; **Giuliano: "Sim, pode aplicar"** — mesma regra para todos os parceiros, de produto ou comerciais.
+- [x] [[klaus-boeing]]: dados de consumo (08/12)
+- [ ] Pesquisa de mercado e quantitativos antes de precificar
+- [ ] Giuliano: apresentar a precificação ao [[wellington-biagio]] (até 31/12)
+- [ ] Giuliano/Débora: regra de compra direta da Meta e cadastro das tabelas no CRM (pedido de 27/11)

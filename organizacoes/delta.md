@@ -3,7 +3,7 @@ type: company
 title: Delta
 tags: [revenda]
 uf: RS
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Delta
 Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de entregas legais do RS (PAD, Licitacon) desde 2021. Interlocutor: [[jorge-alano]]. Ver [[alpha-delta-entregas-rs]].
@@ -28,3 +28,7 @@ Revenda de Porto Alegre/RS ("Contrato 01.2022 - Delta"). Detém os artefatos de 
 - JUR-4313 (Controle de Caixa): due diligence concluída em 01/12; minuta aguarda validação do Giuliano (número do contrato e testemunha). Controle de Caixa fica fora do portfólio geral (30/11).
 - Faturamento: NF de R$ 377.000,00 adiada para 02/01/2027 a pedido de Lauri Ludwig, com ata de reconhecimento de receita (Letícia, 03/12).
 - JUR-4036 (aditivo) solucionado em 01/12. Barra do Guarita: cotação 1365/2026 com desconto aguarda aprovação (04/12).
+
+## Atualização 11/12/2026
+- 10/12/2026: sem aditivo para repasse de produtos de parceiros à JLA (orientação do CEO, via Emelli). 11/12: Giuliano informou ao Lauri Ludwig que os municípios atendidos pela JLA via Betha passam ao contrato da Delta; reunião na semana de 14/12. Ver [[alpha-delta-entregas-rs]].
+- 09/12/2026: permissão de integração sem aprovação no Studio retirada para novas liberações.

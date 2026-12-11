@@ -4,7 +4,7 @@ title: Staf Sistemas
 aliases: [Staf, STAF]
 tags: [revenda]
 uf: MT/MS
-atualizado: 2026-11-27
+atualizado: 2026-12-11
 ---
 # Staf Sistemas
 Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes com experiência anterior na Bahia por outra revenda → candidata à expansão na BA em 2027 ([[expansao-staf-bahia]]). Análise de contratos e tabela específica (set/2026).
@@ -24,3 +24,6 @@ Revenda que atua em MT e MS ("1º TA ao Contrato 34.2008 - STAF"). Integrantes c
 - JUR-4395 (24/11): contrato 04/2015 prevê reequilíbrio econômico-financeiro (reforma tributária).
 - 27/11: tabela CM-RGT-E-078 (ajuste da Beth para a Staf) assinada.
 - Ofício 313: nada novo na semana.
+
+## Atualização 11/12/2026
+- 10/12/2026: Rondonópolis/MT negada (Débora; tratativas diretas), contestada pelo Giuliano em 11/12; Primavera do Leste/MT mantida por +180 dias. Contato: Luciano Silva (gerente comercial).

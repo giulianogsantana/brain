@@ -3,7 +3,7 @@ type: project
 title: Expansão da Staf na Bahia
 tags: [expansao, BA]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Staf na Bahia (2027)
 - Base: [[staf-sistemas]] atua em MT/MS; integrantes já trabalharam na BA por outra revenda.
@@ -25,3 +25,7 @@ atualizado: 2026-12-04
 ## Atualização 04/12/2026
 - **Itaguaçu da Bahia** (JUR-4446): licitação nova com sessão em 07/12/2026; Jurídico perguntou ao Giuliano se a participação é pela Revenda Staf; prazo de impugnação divergente (plataforma 01/12 × lei e edital 02/12). Chamado encerrado em 02/12 "conforme determinação comercial". Participação da [[staf-sistemas]]: não confirmada.
 - **Caetanos/BA**: a ex-revenda "Staf Tecnologia" (descredenciada desde 2024) aparece como antiga fornecedora; se é a "antiga Staff" da dívida: não confirmado.
+
+## Atualização 11/12/2026
+- Itaguaçu da Bahia (sessão de 07/12): resultado e participação da Staf não confirmados nos e-mails.
+- Staf fora da BA: Rondonópolis/MT negada e Primavera do Leste/MT mantida por +180 dias (10/12); ver [[expansao-revendas]].

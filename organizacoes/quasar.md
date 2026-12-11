@@ -4,7 +4,7 @@ title: Quasar
 aliases: [Parceiro Quasar]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Quasar
 Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha em municípios (inferido pelo caso Itatiaia).
@@ -29,3 +29,6 @@ Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha e
 - 30/11: Quasar **em processo de aquisição** (preocupação com retornos e conflito de produtos) ([[2026-11-30-gtm-produtos-parceiros]]).
 - Itatiaia (30/11, Talita): 2019–2025 migrados; 2 anos restantes previstos para 02/12; ambiente até 31/12.
 - JUR-4412: 02/12 documento atualizado no chamado; validação do Giuliano/Talita segue pendente.
+
+## Atualização 11/12/2026
+- 10/12/2026: Projeto Cicero — Gustavo Pinheiro (M&A) pediu aprovação do CEO para TA fora do padrão (Betha vende 70/30; revenda vende 50 Quasar/10 Betha/40 revenda; novos produtos). JUR-4412: minuta pode ser preparada, assinatura aguarda deliberação. Fabio sem acesso à licença de alvará; ajustes de Alvará enviados (09/12).

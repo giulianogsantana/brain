@@ -4,7 +4,7 @@ title: Programa de Parceiros de Produto
 aliases: [Parceiros de Produto, produtos de parceiros]
 tags: [parceiro-produto]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Parceiros de Produto
 - Canais busca SaaS de terceiros para o portfólio (23 produtos na betha.store). Argumento: capilaridade, força de vendas e receita da Betha, sem o parceiro investir em time.
@@ -61,4 +61,19 @@ atualizado: 2026-12-04
 - Agenda da próxima semana: Tess AI, SAGP (parceria de serviço) e Eccosave (07/12); "Substituição Saúde Domiciliar pelo APP Saúde" (08/12); NDA de Parceiro de Produto (10/12).
 - [ ] Validar minuta JUR-4313 (Delta) com número e testemunha
 - [ ] Analisar due diligence da HUB
+- [ ] Responder Rafael Cruz sobre a PontoGov
+
+## Atualização 11/12/2026
+- **Adequação dos parceiros** ([[2026-12-08-1-1-fabio]]): 6 de 24 adequados; não adequados até **31/12** ficam desativados para novas vendas; prazo final **31/01/2027**; acompanhamento semanal. Produto **LR** sai do portfólio (substituir nos contratos). E-mails de ajuste de leiaute enviados pelo [[fabio-canabarro]] (07–10/12): GovView/ObrasPro, GeoSimples, FAEE, e-Licencie (Legislativo), Pitfall (Assistência Social), BW (Terceiro Setor/Diário Oficial), Quasar (Alvará).
+- **[[quasar]] — Projeto Cicero / JUR-4412** (10/12): Gustavo Pinheiro (M&A) pediu ao CEO aprovação de condições fora do padrão: Betha vende 70% Quasar / 30% Betha; **revenda vende 50% Quasar / 10% Betha / 40% revenda**; novos produtos. Minuta pode ser preparada; assinatura aguarda deliberação. ⚠️ Revenda vendendo produto de parceiro conflita com o fim do modelo tríade (23/11) e com o aviso da Lauana de que o modelo via revenda vai mudar (11/12).
+- **JUR-3812** (contrato Inovação, 09–10/12): segmentar carteira por habitantes e região exige revisar Cláusula 2ª §1º e Cláusula 7ª §1º B (obrigação de licitar com aderência mínima de 85% só na carteira atribuída). Jurídico pergunta se o "outro parceiro" para municípios abaixo do limite já existe.
+- **Novos candidatos**: [[tess-ai]] (07/12; aguarda o CEO), [[sagp]] (serviço, 75/25 sobre líquido; due diligence enviada 10/12), [[eccosave]] (07/12; com o Fabio), [[saltcode]] (08/12; avaliação interna até 21/12). [[hub-licitacoes]]: 10–11/12 chamado de Due Diligence aberto no Jurídico pela Ana Langer.
+- **[[geosimples]]**: modelo com empresas de engenharia (Giuliano: "15% do contrato inteiro" > 50% do software); Talita dialoga com 3 empresas.
+- **Teresina/PI**: 09/12 Aderência "De acordo" com desconto de R$ 60 mil no BI; GOV Digital (R$ 40 mil) sem resposta. Giuliano repassou à Talita (07/12).
+- **Leads COMAC** (Juliana dos Reis, 10/12): ObrasPro — Cocal do Sul com aditivo para dezembro; São Joaquim e 4 municípios em negociação; Bocaina do Sul e Itapema para 2027; Pitfall (Celso Ramos) e Quasar Eventos (Balneário Camboriú) em janeiro.
+- **App Saúde** substitui o Saúde Domiciliar (reunião 10/12; Atibaia antecipada por edital); MRKT-525 e INT-381.
+- **NDA de Parceiro de Produto** (10/12): gravação de 30 s, sem conteúdo. JUR-4436 (NDA Esper) com pesquisa de satisfação em 09/12 (concluído: inferido).
+- [ ] Validar minuta JUR-4313 (Delta) com número e testemunha
+- [ ] Giuliano: falar com a Talita sobre LR e prazo dos parceiros
+- [ ] Responder Ezequiel/Ramon sobre SaltCode × Beth (até 21/12)
 - [ ] Responder Rafael Cruz sobre a PontoGov

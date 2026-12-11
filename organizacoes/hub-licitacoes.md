@@ -4,7 +4,7 @@ title: HUB Licitações / HUB Consultoria
 aliases: [HUB Licitações, HUB Consultoria, HUB]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # HUB Licitações / HUB Consultoria
 Candidata a parceira de produto (Gestão Patrimonial em Ilhota/SC, Planejamento Estratégico, módulo viário). Que "HUB Licitações" e "HUB Consultoria" sejam a mesma empresa: inferido (mesmo contato, Vinícius).
@@ -21,3 +21,6 @@ Candidata a parceira de produto (Gestão Patrimonial em Ilhota/SC, Planejamento 
 
 ## Fontes
 - E-mail "Betha - Documentos Due Diligence" (30/11 e 04/12/2026)
+
+## Atualização 11/12/2026
+- 10/12/2026: Giuliano pediu à [[ana-carla-langer]] chamado no Jurídico para a Due Diligence da HUB (potencial parceiro de serviço, já atua em Ibirité, indicado pela equipe técnica). 11/12: chamado aberto (número não informado).

@@ -3,7 +3,7 @@ type: project
 title: Revisões contratuais de canais (diversas)
 tags: [contrato]
 status: ativo
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # Revisões contratuais
 - **Contratos tríades**: 10% ou 15% para a Betha incidem sobre bruto ou líquido da recorrência revenda–entidade? (out/2026) [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]]
@@ -70,3 +70,22 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 - [ ] Validar distrato AGMR (JUR-4427)
 - [ ] Aprovar/recusar descontos Barra do Guarita e Consisp no CRM
 - [ ] Aceitar/recusar JUR-4036 e JUR-3878 até ~06/12
+
+## Atualização 11/12/2026
+- **Modelo novo Parceiro Comercial → Revenda** (e-mail "Avaliação de impactos", 07–10/12): [[emelli-fernandes]] pediu à Controladoria o impacto financeiro e tributário (bitributação, contrato não distingue produto próprio × terceiros). 10/12 [[leticia-figueredo]] fez 4 perguntas: Betha fica com 35% ou tabela de fornecimento? pagamento igual às revendas atuais (3 parcelas, sem vínculo ao recebimento)? parceiro de produto mantém 50% (exemplo: hoje 100 → 50 parceiro e 10 Betha; no novo, Betha fatura 35 e parceiro receberia 17,50)? regime tributário de cada revenda? **Emelli pediu ao Giuliano que responda.**
+- **[[target]] — JUR-4142** (09/12): Jurídico perguntou se a OC/OS da Target para Varginha foi emitida (só há o contrato-mãe) e, como combinado pessoalmente, **Giuliano confirma com Comercial e Serviços como o parceiro será pago**; se recorrente, outro instrumento.
+- **Sabáudia/PR ([[publis]])**: aditivo de 90 dias sem reajuste (vencia 08/12) a pedido do cliente; 08/12 [[leiz]] "De acordo". Giuliano não respondeu; formalização: não confirmada.
+- **Timóteo/MG**: IPM venceu certame que inclui Educação; pedidos de backup (Educação em 07/12; Suíte Cloud, 30 módulos, em 10/12). Divergência sobre o tipo de conta: Mário Alex diz venda indireta (revenda [[solucao-mg]]); Giuliano diz que Educação é contrato direto via Grandes Contas; Leiz: contrato direto com atuação técnica da revenda. INT-486 e JUR-4490: backup da Saúde disponível (corte 10/12 18h12, download por 20 dias); ofício após todos os backups. 11/12 Giuliano passou à Leiz. Fonte: e-mails de 07–11/12.
+- **[[solucao-mg]] — JUR-4414**: chamado encerrado em 08/12 "tendo em vista as orientações" (conteúdo não visto). Comunicação antes de 28/12 segue sem registro.
+- **Jambeiro — JUR-4493** (09–10/12): Ofício 2.411/2026 (auditoria de acessos, dados de saúde): Betha extraiu logs dos itens 3–5 (19.091 eventos, 05/07–07/11/2026), entrega por canal seguro só à revenda com termo de finalidade; demais itens com revenda/prefeitura. 10/12 Jurídico pergunta se pode encerrar.
+- **Status Tecnologia**: pedido de cópia dos contratos (11/12) com a [[lauana-silva]]; ver [[status-tecnologia]].
+- **Tabela de preços** (07/12, [[eduarda-mondardo]]): revendas praticam em média **23,5% abaixo da tabela** (11,8% sem MT e MS); 4 estados acima (Maracanaú/CE +59,8%); Tributos com maior desconto (AM). Sem resposta registrada.
+- **Zoonoses**: 10/12 CEO autorizou iniciar em Votuporanga/SP (revenda BW, edital), com vídeo de demonstração e análise de aderência pela Maite Passos; preço por simulador de exceção para piloto.
+- **Remuneração variável de novembro (revendas)**: Controladoria enviou em 09/12; **dúvidas até 14/12**.
+- Barra do Guarita: aprovação de desconto no CRM segue sem registro.
+- [ ] Responder às 4 perguntas da Letícia (modelo revenda)
+- [ ] Target/Varginha: confirmar forma de pagamento (JUR-4142)
+- [ ] Remuneração variável de novembro: retorno até 14/12
+- [ ] Comunicação à Revenda Solução antes de 28/12
+- [ ] Validar distrato AGMR (JUR-4427)
+- [ ] Aprovar/recusar desconto Barra do Guarita no CRM

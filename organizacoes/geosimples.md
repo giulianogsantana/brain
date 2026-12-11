@@ -4,7 +4,7 @@ title: GeoSimples
 aliases: [Geosimples, Gel Simples]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 # GeoSimples
 Parceiro integrado à plataforma Betha (Studio de Aplicações), com produto de processamento/geoprocessamento (inferido).
@@ -22,3 +22,6 @@ Parceiro integrado à plataforma Betha (Studio de Aplicações), com produto de 
 
 ## Fontes
 - E-mails "GeoSimples | Revisão de permissão no Studio Aplicações" (01–03/12/2026) e "Parceria Betha - Relatório Ajustes de Leiaute - Geosimples" (03/12/2026)
+
+## Atualização 11/12/2026
+- 09/12/2026: permissão retirada (AP-11947), liberações existentes mantidas; regra estendida a todos os parceiros (Giuliano). 08/12: ajustes de leiaute de Geoprocessamento enviados pelo Fabio; modelo com empresas de engenharia em discussão ([[2026-12-08-1-1-fabio]]).

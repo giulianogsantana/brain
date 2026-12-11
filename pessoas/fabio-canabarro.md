@@ -5,7 +5,7 @@ aliases: [Fábio, Fabio Canabarro]
 tags: [betha, equipe-canais, parcerias]
 organizacao: "[[betha-sistemas]]"
 cargo: Consultor de Novos Negócios e Parcerias
-atualizado: 2026-11-13
+atualizado: 2026-12-11
 ---
 # Fabio Moraes Canabarro
 Consultor de Novos Negócios e Parcerias; 1:1 com o Giuliano (10/11/2026).
@@ -16,3 +16,6 @@ Consultor de Novos Negócios e Parcerias; 1:1 com o Giuliano (10/11/2026).
 
 ## Relações
 - [[parceiros-de-produto]]
+
+## Atualização 11/12/2026
+- 08/12/2026: 1:1 ([[2026-12-08-1-1-fabio]]): adequação de 24 parceiros (6 prontos; meta ~75% até o fim do ano); enviou e-mails de ajuste a 7 parceiros (07–10/12); assume o contato com a [[eccosave]].
