@@ -96,3 +96,7 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 - Serviço por demanda PN: 90% do líquido ao parceiro; contínuo como produto. Royalties de 30% sobre outros itens da licitação na maioria dos contratos atuais de revenda deixam de existir no novo modelo fixo.
 - Produto de parceiro via revenda: nova diretriz CEO de 50% bruto à Betha e 40% ao parceiro de produto (base deste último a esclarecer); modelar efeitos tributários sem pressupor crédito integral. Ver [[modelos-de-parceria-betha]].
 - Cinco maiores revendas no lucro real; regimes das demais não confirmados. Não há DRE individual de revenda, custo unitário de IaaS/sustentação, carga Betha por operação ou preço final Staf disponíveis. Usar DRE interna e cenários externos identificados como estimativas. Fonte: Giuliano, 14/12/2026; [[analise-mercado-grp]].
+
+## Complemento 14/12/2026 — validações do modelo de fornecimento
+- Fly substituído pelo equivalente Cloud em 01/01/2027, sem duplicar observações Fly/Cloud; demais equivalências individualmente. Pacotes PN mesmo contínuos: 90% líquido ao parceiro; data center RVA atual: 30% royalties.
+- Novo fornecimento de terceiros: tabela fixa, exemplo 60% da referência comercial original (50 partes fabricante +10 Betha), com distribuição após impostos. A resposta de 40% do líquido Betha diverge aritmeticamente dessa composição; pendente esclarecer qual prevalece. Não usar 50% do preço efetivo do contrato como regra fixa. Fonte: Giuliano 14/12/2026 23h21. Ver [[modelos-de-parceria-betha]] e [[analise-mercado-grp]].
