@@ -100,3 +100,6 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 ## Complemento 14/12/2026 — validações do modelo de fornecimento
 - Fly substituído pelo equivalente Cloud em 01/01/2027, sem duplicar observações Fly/Cloud; demais equivalências individualmente. Pacotes PN mesmo contínuos: 90% líquido ao parceiro; data center RVA atual: 30% royalties.
 - Novo fornecimento de terceiros: tabela fixa, exemplo 60% da referência comercial original (50 partes fabricante +10 Betha), com distribuição após impostos. A resposta de 40% do líquido Betha diverge aritmeticamente dessa composição; pendente esclarecer qual prevalece. Não usar 50% do preço efetivo do contrato como regra fixa. Fonte: Giuliano 14/12/2026 23h21. Ver [[modelos-de-parceria-betha]] e [[analise-mercado-grp]].
+
+## Validação final — continuação de 14/12/2026
+- Distribuição do fornecimento fixo de produtos de terceiros: 90% do líquido após tributos ao fabricante parceiro, 10% à Betha. Preço final da revenda não constitui base de repasse. Supera as hipóteses anteriores de 40% e 50:10; ver [[modelos-de-parceria-betha]]. Fonte: Giuliano, continuação da conversa de 14/12/2026.
