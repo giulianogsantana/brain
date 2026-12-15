@@ -3,7 +3,7 @@ type: concept
 title: Modelos de parceria da Betha
 aliases: [modelos comerciais, RVA, revendas, parceiro de negócio, grandes contas, pequenas contas, parceiro de produto, parceiro de serviço, finders]
 tags: [betha, canais, framework]
-atualizado: 2026-12-04
+atualizado: 2026-12-14
 ---
 # Modelos de parceria da Betha
 
@@ -55,3 +55,9 @@ Em estruturação. Para 2027, Canais faz só a governança de credenciamento; ca
 ## Atualização 04/12/2026
 - **Finder (dez/2026)**: Giuliano estrutura um parceiro que só indica oportunidades (não negocia na prefeitura), com comissão por **12 meses** após a implantação; pode indicar à Betha ou à revenda ([[2026-12-01-g5-belo-horizonte]]). Em 03/12 relatou que o **Wellington não quer mais o modelo atual de Finder para a equipe** ([[2026-12-03-betha-octo]]). ⚠️ Revisar o alinhamento de jun/2026 acima.
 - **Grandes contas** passam a ser definidas por **complexidade de projeto**, não por habitantes (relato de 03/12/2026).
+
+## Atualização 14/12/2026 — regras confirmadas por Giuliano
+- PN, produto próprio: Betha fatura 100% e repassa 50% do líquido recorrente; premissa informada de impostos 10,5%. Produto terceiro no PN: 15% Betha, 35% PN, 50% parceiro de produto sobre líquido.
+- PN, serviço por demanda: 90% do líquido ao parceiro. Serviço contínuo/pacote entra como produto recorrente; não aplicar automaticamente regra de 90%.
+- Revenda, produto próprio: referência 35% do bruto (30% royalties + 5% IaaS); Staf opera por tabela fixa, não reconstruir preço final com 35%. Na maioria dos contratos atuais, outros produtos/serviços comercializados na mesma licitação têm royalties de 30%; esta cláusula geral será descontinuada no novo modelo de tabela fixa.
+- Produto de parceiro via revenda: Giuliano informa repasse atual de 10% do bruto à Betha e 35% do líquido ao parceiro de negócios; base exata do líquido e fluxo restante precisam de confirmação (não inferir). Novo modelo: diretriz CEO de repasse de 50% do bruto à Betha e posterior repasse de 40% ao parceiro de produto; base dos 40% ainda não confirmada; considerar incidência tributária em cada operação e créditos elegíveis. [Tabela de produtos parceiros](https://docs.google.com/spreadsheets/d/13_V3xgGbBBCB3SedYKv16SYKu6vrY5PqLIoz5N3ME2s/edit) tem percentuais históricos variados, não confundir com nova diretriz. Fonte: Giuliano, 14/12/2026.
