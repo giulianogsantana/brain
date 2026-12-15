@@ -3,7 +3,7 @@ type: project
 title: Revisões contratuais de canais (diversas)
 tags: [contrato]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 ---
 # Revisões contratuais
 - **Contratos tríades**: 10% ou 15% para a Betha incidem sobre bruto ou líquido da recorrência revenda–entidade? (out/2026) [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]]
@@ -89,3 +89,10 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 - [ ] Comunicação à Revenda Solução antes de 28/12
 - [ ] Validar distrato AGMR (JUR-4427)
 - [ ] Aprovar/recusar desconto Barra do Guarita no CRM
+
+## Atualização 14/12/2026 — nova tabela e neutralidade
+- Giuliano orienta não utilizar a meta de 45% de 13/11 como premissa de precificação neste estudo; preservada como registro histórico, não anulada como diretriz do CEO. Aceita eventual queda de receita na migração; medir impacto separadamente após formar a tabela.
+- Aprovado racional de tabela nacional por produto, população e tipo de entidade, com calibração regional, piso econômico Betha e teto operacional da revenda. Consórcios: Outras Entidades e população do município sede. Cortesias: manter zero mesmo quando há cobranças históricas.
+- Serviço por demanda PN: 90% do líquido ao parceiro; contínuo como produto. Royalties de 30% sobre outros itens da licitação na maioria dos contratos atuais de revenda deixam de existir no novo modelo fixo.
+- Produto de parceiro via revenda: nova diretriz CEO de 50% bruto à Betha e 40% ao parceiro de produto (base deste último a esclarecer); modelar efeitos tributários sem pressupor crédito integral. Ver [[modelos-de-parceria-betha]].
+- Cinco maiores revendas no lucro real; regimes das demais não confirmados. Não há DRE individual de revenda, custo unitário de IaaS/sustentação, carga Betha por operação ou preço final Staf disponíveis. Usar DRE interna e cenários externos identificados como estimativas. Fonte: Giuliano, 14/12/2026; [[analise-mercado-grp]].
