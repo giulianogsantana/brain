@@ -4,7 +4,7 @@ title: Modelo de receita por consumo da plataforma (APIs e Estúdio)
 aliases: [consumo da plataforma, cobrança de APIs, Estúdio de Aplicações, data lake]
 tags: [produto, receita, parceiros]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Consumo da plataforma: APIs, Estúdio e governança de parceiros
 Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de parceiros aos dados.
@@ -47,3 +47,8 @@ Definir como cobrar pelo consumo de APIs/Estúdio e como governar o acesso de pa
 - [ ] Pesquisa de mercado e quantitativos antes de precificar
 - [ ] Giuliano: apresentar a precificação ao [[wellington-biagio]] (até 31/12)
 - [ ] Giuliano/Débora: regra de compra direta da Meta e cadastro das tabelas no CRM (pedido de 27/11)
+
+## Atualização 18/12/2026
+- 14/12: MCP da Betha em construção, lançamento previsto no 1º trimestre de 2027; hoje o cliente consulta as APIs de integração (relato na demo de Formiga, [[2026-12-15-segura-demo-formiga]]).
+- AP-11921 (expiração de acessos técnicos de revendas): ver [[revisoes-contratuais]].
+- Precificação ao CEO até 31/12: sem registro na semana.

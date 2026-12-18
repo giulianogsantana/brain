@@ -4,7 +4,7 @@ title: PontoGov
 aliases: [Ponto Gov]
 tags: [parceiro-produto]
 uf: SC
-atualizado: 2026-12-04
+atualizado: 2026-12-18
 ---
 # PontoGov
 Fornecedora de Brusque/SC com funcionalidades que a Betha não tem (Transferências Voluntárias; Conselhos e Comissões); candidata a parceria.
@@ -17,3 +17,6 @@ Fornecedora de Brusque/SC com funcionalidades que a Betha não tem (Transferênc
 
 ## Fontes
 - E-mail "Avaliação de parceria com a PontoGov" (30/11/2026)
+
+## Atualização 18/12/2026
+- 14/12/2026: Giuliano respondeu ao Rafael Cruz: Transferências Voluntárias e Conselhos e Comissões são funcionalidades, não módulos; levar ao desenvolvimento/produtos. PontoGov é concorrente na linha Pessoal.

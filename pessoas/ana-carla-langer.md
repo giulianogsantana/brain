@@ -5,7 +5,7 @@ aliases: [Ana Carla, Ana Langer, Ana]
 tags: [betha, equipe-canais]
 organizacao: "[[betha-sistemas]]"
 cargo: Planejamento de Canais (assinatura nos e-mails, nov/2026)
-atualizado: 2026-11-27
+atualizado: 2026-12-18
 ---
 # Ana Carla Langer
 Da equipe de Canais; conduz a operação contratual com revendas (aditivos, reajustes, repasses) e pede o "de acordo" do Giuliano.
@@ -25,3 +25,6 @@ Da equipe de Canais; conduz a operação contratual com revendas (aditivos, reaj
 
 ## Atualização 27/11/2026
 - 25/11: enviou ao CEO a prorrogação de Botelhos (com de acordo do Giuliano). 26–27/11: TA da [[quasar]] e encerramento das oportunidades de Itatiaia até 31/12; Boa Esperança (termo CSM).
+
+## Atualização 18/12/2026
+- 18/12: 1:1 ([[2026-12-18-1-1-ana]]): transição Tosper → Staf, licenças de ex-clientes, pauta com Débora/Letícia/Fernanda. 10–18/12: conduz a due diligence da [[hub-licitacoes]] (JUR-4505). 18/12: recredenciamento da Delta. Enviará convites de treinamento às revendas por card no WhatsApp.

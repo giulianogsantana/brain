@@ -4,7 +4,7 @@ title: SADI / SEDUC-AM
 aliases: [SADI, SEDUC]
 tags: [parceiro, contrato, AM]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # SADI / SEDUC-AM
 Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: implantação nas escolas, aceite, faturamento e repasse.
@@ -64,3 +64,11 @@ Projeto educacional contratado pela [[seduc-am]] com execução pela [[sadi]]: i
 - [x] Resposta à cobrança de encargos (Controladoria: sem encargos, 08/12)
 - [ ] Alternativa para a NF de novembro — Letícia + diretoria
 - [ ] Acompanhar reação da SADI ("seguir o instrumento contratual")
+
+## Atualização 18/12/2026
+- **Notificação extrajudicial da SADI** (11/12, enviada por [[yvens-braun]]): registra o atraso da competência outubro (R$ 186.161,25, vencida em 25/11 e paga em 07/12) e reserva o direito de cobrar encargos; exige pagar **novembro (R$ 186.161,25) até 28/12/2026** e **dezembro (R$ 186.161,25) até 25/01/2027**, sem condicionar a procedimentos internos ou ao repasse da SEDUC; cita o 7º TA (Betha assume o risco de inadimplência do ente por até 90 dias). Se descumprido: protesto, órgãos de crédito e medidas judiciais. 14/12 José Alberto (Betha) respondeu que haverá resposta formal.
+- **JUR-4512** (Notificação SADI): minuta validada por Maria Luiza Buzanelo e Letícia; reunião com o CEO marcada para 18/12, 7h30, para validar o documento. Resultado e envio: não confirmados.
+- 17/12: Giuliano enviou ao Wellington o "Histórico de datas - Betha x SADI x SEDUC" (apresentação executiva), a pedido dele.
+- Empenho de novembro da SEDUC e alternativa para a NF: sem atualização.
+- [ ] Resposta formal à notificação (JUR-4512) — validação do CEO em 18/12
+- [ ] Pagamento da competência novembro até 28/12/2026 (Controladoria)

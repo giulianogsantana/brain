@@ -4,7 +4,7 @@ title: Betha Sistemas
 aliases: [Betha]
 tags: [empregador, govtech]
 uf: SC
-atualizado: 2026-11-07
+atualizado: 2026-12-18
 ---
 # Betha Sistemas
 Empresa onde o Giuliano é Gerente de Canais. SaaS para gestão pública municipal: prefeituras, câmaras, institutos de previdência, fundos, fundações e consórcios.
@@ -29,3 +29,9 @@ Empresa onde o Giuliano é Gerente de Canais. SaaS para gestão pública municip
 ## Ecossistema
 Órgãos e entes: [[orgaos-publicos]]. Parceiros em análise contratual: [[faee]].
 Ver [[modelos-de-parceria-betha]] e a pasta `organizacoes/`.
+
+## Atualização 18/12/2026
+- **[[mario-alex]] assume como COO em 02/01/2027**, com Diretoria de Tecnologia, Diretoria de Produto, Inteligência de Operações e Diretoria de Serviços (que segue acumulando). Objetivo: presença em governos estaduais, capitais e grandes municípios sem perder pequenos e médios. Fonte: comunicado interno de 17/12/2026.
+- **[[rodrigo-nunes]] entra como CRO em 07/01/2027** (convite de 17/12).
+- ⚠️ [[debora-pamplona]] assina e-mails como "Gerente de Vendas - Grandes Contas" (dez/2026); esta página a registra como Diretora Comercial interina. A confirmar.
+- Ditos em reuniões de dez/2026 (não verificados): faturamento 2026 de ~R$ 207 mi; ~700 funcionários, quase todos CLT.

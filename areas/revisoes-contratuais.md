@@ -3,7 +3,7 @@ type: project
 title: Revisões contratuais de canais (diversas)
 tags: [contrato]
 status: ativo
-atualizado: 2026-12-14
+atualizado: 2026-12-18
 ---
 # Revisões contratuais
 - **Contratos tríades**: 10% ou 15% para a Betha incidem sobre bruto ou líquido da recorrência revenda–entidade? (out/2026) [[chatgpt-2026-10-21-contratos-triades-percentual-bruto]]
@@ -103,3 +103,21 @@ Reuniões em 13/11: "Novo Contrato Revendas - Análise" e "Modelo Contrato Reven
 
 ## Validação final — continuação de 14/12/2026
 - Distribuição do fornecimento fixo de produtos de terceiros: 90% do líquido após tributos ao fabricante parceiro, 10% à Betha. Preço final da revenda não constitui base de repasse. Supera as hipóteses anteriores de 40% e 50:10; ver [[modelos-de-parceria-betha]]. Fonte: Giuliano, continuação da conversa de 14/12/2026.
+
+## Atualização 18/12/2026
+- **Reforma tributária** ([[2026-12-16-reforma-tributaria-revendas]]): reequilíbrio para manter receita líquida; tabela só para contratos novos; 18/12 modelo de ofício enviado às revendas; JUR-4551 com modelo para ajuste.
+- **Nova tabela de revendas** ([[2026-12-18-1-1-ana]]): base 50% do líquido, sem desconto de até 95%, condição agressiva para volume; apresentação na segunda (21/12). Consultoria (não identificada) entregou estudo com duas sugestões de tabela, que parece favorecer mais a Betha que as revendas; leitura do Giuliano pendente. DAF-1049 (15/12): Controladoria pede informações da tabela para análise. ⚠️ A base "50% do líquido" convive com a diretriz de 14/12 (tabela nacional sem impor 45%); a confirmar se é a mesma premissa.
+- **Acesso técnico de revendas (JUR-4524 / AP-11921)**: 15/12 Emelli: contratos não regulam o acesso; recomenda vincular ao vínculo do técnico e transição negociada com Canais. Resposta (autor inferido: Anderson Alves): manter **expiração obrigatória** e **e-mail corporativo**, prazo de adequação de 45–60 dias; Canais define data de corte e comunicado. 17/12: especificação segue nessas premissas.
+- **JUR-3945 (Modelo Revendas)**: 16/12 Jurídico pede retorno do Giuliano.
+- **Itatiaia ([[custom]])**: 17/12 a revenda informou que a recusa do reajuste pela prefeitura foi **verbal**, sem documento. De acordo do Giuliano: pendente.
+- **CM Barra Mansa**: 16/12 repasse corrigido para 30% e reembolso de R$ 1.810,53 à revenda (Transparência Fly) no faturamento de janeiro.
+- **Planura**: Saúde Fly liberado por 90 dias para exportação de dados (Leiz, 16/12). **Barão do Triunfo/RS**: Transparência Fly até 31/12 (14/12).
+- **Timóteo/MG**: 11/12 Mário Alex: venda indireta, seguir o procedimento do contrato da revenda; Giuliano passou à Leiz.
+- **Recredenciamento 1º sem/2027**: Delta questionou a documentação (18/12).
+- **Status Tecnologia**: Lauana trata a cópia dos contratos e avisa que o modelo de produtos de parceiros via revenda vai mudar (11/12).
+- Pequenas contas: contratos atuais valem até 2028; Altamira com conflito de dois parceiros no CRM ([[2026-12-18-parceiro-negocio-pequenas-contas]]).
+- Remuneração variável de novembro (dúvidas até 14/12), Target/Varginha, Solução antes de 28/12, AGMR, Barra do Guarita: sem registro na semana.
+- [ ] Apresentar nova tabela de revendas (21/12)
+- [ ] Definir data de corte e comunicado do AP-11921
+- [ ] Retornar JUR-3945
+- [ ] De acordo sobre o reajuste de Itatiaia

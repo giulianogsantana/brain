@@ -3,7 +3,7 @@ type: project
 title: Expansão da Staf na Bahia
 tags: [expansao, BA]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Staf na Bahia (2027)
 - Base: [[staf-sistemas]] atua em MT/MS; integrantes já trabalharam na BA por outra revenda.
@@ -29,3 +29,13 @@ atualizado: 2026-12-11
 ## Atualização 11/12/2026
 - Itaguaçu da Bahia (sessão de 07/12): resultado e participação da Staf não confirmados nos e-mails.
 - Staf fora da BA: Rondonópolis/MT negada e Primavera do Leste/MT mantida por +180 dias (10/12); ver [[expansao-revendas]].
+
+## Atualização 18/12/2026
+- **Reunião com Wellington e Cassiano** ([[2026-12-18-bahia-tosper-staf]]): carteira da Bahia hoje ligada ao parceiro [[tosper]] passa à [[staf-sistemas]], **50/50 sem redução de comissões**; contratos migram para revenda padrão conforme vencerem. Vários vencem em 31/12 (alguns já vencidos): Giuliano revisa com o Jurídico. Staf traz nova revenda do MS (migração em 2027).
+- **Itaguaçu da Bahia**: 14/12 Daiani suspendeu a análise do Pré-Vendas; Giuliano agendou a conversa com o CEO. 18/12: Staf **autorizada a participar**; nova impugnação até 22/12 (licitação publicada, impugnação anterior sem resposta).
+- 1:1 Ana ([[2026-12-18-1-1-ana]]): faturamento segue com a Betha por ao menos 1 ano; 35% não se aplica; Wellington ainda não aprovou todos os pontos do repasse; licenças de ex-clientes Tosper serão derrubadas.
+- Dívida da antiga Staff: Cassiano mantém que não responde pessoalmente e pede que sua versão vá ao conselho.
+- **Ofício 313 (JUR-4296)**, 16/12: time técnico atua nos incidentes (planilha de acompanhamento); revenda não respondeu ao Jurídico com a documentação restante.
+- [ ] Giuliano: contratos BA com vencimento em 31/12 × Jurídico
+- [ ] Giuliano: tabela e contrato de revenda para a Staf (semana de 21/12)
+- [ ] Cassiano: impugnação de Itaguaçu até 22/12

@@ -4,7 +4,7 @@ title: Alpha / Delta: entregas legais do RS
 aliases: [aditivo Delta, artefatos RS]
 tags: [contrato, RS]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Alpha / Delta: entregas legais do RS
 - Necessidade: a [[alpha]] precisa dos artefatos de entregas legais do RS (PAD, Licitacon) que pertencem à [[delta]] desde 2021.
@@ -27,3 +27,10 @@ atualizado: 2026-12-11
 - 09/12: regra da [[geosimples]] estendida: permissão de integração sem aprovação no Studio retirada também da [[delta]] (novas liberações).
 - Barra do Guarita: desconto no CRM e assinatura do aditivo pelo [[jorge-alano]]: sem registro.
 - [ ] Reunião com a Delta (Lauri) sobre o novo modelo de Grandes Contas — semana de 14/12
+
+## Atualização 18/12/2026
+- Reunião com a Delta (Lauri) sobre JLA → contrato Delta: sem registro na agenda ou no tl;dv da semana.
+- 16/12: Lauri (Delta) recebe da Jéssica modelos de cálculo da reforma tributária ([[2026-12-16-reforma-tributaria-revendas]]).
+- 18/12: Delta questionou a documentação do recredenciamento 1º sem/2027 (Ana encaminhou ao Jurídico e Financeiro; Leiz em cópia). Nicole finaliza alterações da Delta (1:1 Ana).
+- 14/12: Transparência Fly reativado em Barão do Triunfo/RS (cliente da Delta) em caráter de exceção até 31/12/2026 (Leiz de acordo; Giuliano autorizou).
+- [ ] Reunião com a Delta (Lauri) sobre JLA

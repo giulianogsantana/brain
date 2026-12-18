@@ -5,7 +5,7 @@ aliases: [Wellington, CEO]
 tags: [betha, diretoria]
 organizacao: "[[betha-sistemas]]"
 cargo: CEO
-atualizado: 2026-11-13
+atualizado: 2026-12-18
 ---
 # Wellington Biagio
 CEO da [[betha-sistemas]]; o Giuliano reporta diretamente a ele. Chegou como "novo CEO" e criou a Gerência de Canais.
@@ -28,3 +28,7 @@ CEO da [[betha-sistemas]]; o Giuliano reporta diretamente a ele. Chegou como "no
 - 13/11: diretrizes para o novo contrato de revendas (margem 45%, índices de desempenho, saúde financeira semestral, Betha como fabricante). Ver [[revisoes-contratuais]].
 - 13/11: análise financeira das revendas no credenciamento e recredenciamento a partir de jan/2027.
 - Deve localizar as atas do conselho sobre a dívida da Staff ([[2026-11-11-betha-staf]]).
+
+## Atualização 18/12/2026
+- 17/12: aprovou o TA da [[quasar]] (Projeto Cicero). 17/12: reunião com Débora e Giuliano define venda direta × indireta e realoca 2 vagas a Canais ([[planejamento-canais-2027]]). 18/12: reunião sobre a Bahia com o Cassiano ([[2026-12-18-bahia-tosper-staf]]); validação da resposta à notificação da SADI (JUR-4512).
+- 15/12: Giuliano registra que a baixa recorrência de reuniões com o CEO gerou falta de contexto e quer aumentá-la ([[2026-12-15-produtos-parceiro-fluxo]]).

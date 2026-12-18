@@ -4,7 +4,7 @@ title: Planejamento estratégico e de receita de Canais 2027
 aliases: [plano 2027, plano de receita, plano de orçamento]
 tags: [planejamento, 2027]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Planejamento de Canais 2027
 Plano estratégico, de receita e de orçamento da Gerência de Canais para apresentar ao CEO e à diretoria.
@@ -59,3 +59,16 @@ Plano estratégico, de receita e de orçamento da Gerência de Canais para apres
 - [ ] Comentar o Portfólio de Soluções (16/12)
 - [ ] Responder à Paloma sobre Conexidades 2027
 - [ ] Alinhar com Débora/CEO a regra de área venda direta × revenda
+
+## Atualização 18/12/2026
+- **Divisão de responsabilidades** (reunião de 17/12 com Wellington, Débora e Giuliano; formalizada por [[leticia-figueredo]] em 18/12): **venda direta = [[debora-pamplona]]**; **venda indireta (contrato parceiro × cliente) = Giuliano**. **Todos os parceiros de pequenas contas migram para o modelo de revenda**: Giuliano negocia a transição, Débora mantém o atendimento comercial atual. Gastos: parceiros de negócio pequenas contas (atuais e em transição) e parceiros de produto = Giuliano; grandes contas = Débora. Desdobramento em [[2026-12-18-parceiro-negocio-pequenas-contas]].
+- **Liderança**: [[mario-alex]] assume como **COO em 02/01/2027** (Tecnologia, Produto, Inteligência de Operações e Serviços). **[[rodrigo-nunes]] entra como CRO em 07/01/2027** (apresentação a Canais em 17/12). Na conversa de 15/12 ([[2026-12-15-conversa-mentoria-gilberto]]): canais e parceiros na estrutura do Giuliano, sem diretoria comercial intermediária.
+- **Regra de área (Rondonópolis)**: a divisão de 17/12 define dono da venda indireta, mas não a prioridade de atuação por município. ⚠️ Segue aberta.
+- **Data Driven**: Giuliano preencheu a planilha do multiplicador em 16/12 (e-mail à Eduarda, "Perdão pelo atraso"). Atualização quinzenal de status às terças, 11h, de 12/01 a 27/07/2027 (convite de 14/12).
+- **Conexidades 2027**: 14/12 [[lauana-silva]] respondeu à Paloma com status (Socorro: contrato de out/2025 faturado em 01/04/2026, R$ 34.605,00/mês, não vinculado à campanha; Angatuba: lead do ConexCidades 2026, visita em janeiro; Amparo, Pitangueiras, Descalvado cadastrados no CRM; Jaú: revenda quer conduzir, antes mapeado para Grandes Contas). Posição do Giuliano sobre participar: sem registro.
+- Agendas sem gravação: "Plano de Receita V05" (17/12), "Parceiros de Negócio" (17/12, 8h), "Apresentação do CRO para Canais" (17/12), "Portfólio de Soluções Betha (Módulos)" (18/12), "PC para Revendas" (14/12), "Canais - Parceiros Pequenas Contas x Revendas" (15/12).
+- Marketing 2027: retenção, receita e marca empregadora, sem aumento de equipe ou orçamento ([[2026-12-18-fluxo-treinamento-interno]]).
+- Contradição de meta (+35% × "10% → 30%"): sem fato novo.
+- [x] Indicar multiplicador Data Driven (16/12)
+- [ ] Responder à Paloma sobre Conexidades 2027
+- [ ] Definir regra de prioridade de área venda direta × revenda (com o CEO/CRO)

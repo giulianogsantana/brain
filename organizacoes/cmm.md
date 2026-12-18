@@ -3,7 +3,7 @@ type: company
 title: CMM
 tags: [revenda]
 uf: MG
-atualizado: 2026-11-27
+atualizado: 2026-12-18
 ---
 # CMM
 Revenda Betha sediada em **Belo Horizonte/MG**; Pará de Minas/MG é um de seus municípios clientes. Fundador: [[sergio-cardoso]].
@@ -22,3 +22,6 @@ Revenda Betha sediada em **Belo Horizonte/MG**; Pará de Minas/MG é um de seus 
 - 26/11: Financeiro confirmou o desconto de **R$ 36.088,43 na nota de novembro** (PM Luz). Faturamento de dezembro antecipado para 10/12, empenhos até 08/12.
 - 27/11: [[debora-pamplona]] autorizou a passagem de **Caratinga/MG** para a CMM; [[leiz]] faz a alteração.
 - JUR-4395: contrato da CMM não prevê reequilíbrio econômico-financeiro (reforma tributária).
+
+## Atualização 18/12/2026
+- 14–15/12: [[sergio-cardoso]] participou da demonstração da [[senhasegura]] à Prefeitura de Formiga/MG ([[2026-12-15-segura-demo-formiga]]). 16/12: Sérgio e Robison Pereira na agenda de reforma tributária.

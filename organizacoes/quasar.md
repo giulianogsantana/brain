@@ -4,7 +4,7 @@ title: Quasar
 aliases: [Parceiro Quasar]
 tags: [parceiro-produto]
 uf: 
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Quasar
 Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha em municípios (inferido pelo caso Itatiaia).
@@ -32,3 +32,8 @@ Parceiro com produtos de gestão fiscal/e-Nota que substituem soluções Betha e
 
 ## Atualização 11/12/2026
 - 10/12/2026: Projeto Cicero — Gustavo Pinheiro (M&A) pediu aprovação do CEO para TA fora do padrão (Betha vende 70/30; revenda vende 50 Quasar/10 Betha/40 revenda; novos produtos). JUR-4412: minuta pode ser preparada, assinatura aguarda deliberação. Fabio sem acesso à licença de alvará; ajustes de Alvará enviados (09/12).
+
+## Atualização 18/12/2026
+- 17/12/2026: **CEO aprovou** o TA do Projeto Cicero (e-mail "Aprovado. Podemos seguir."; anexado ao JUR-4412).
+- 18/12: Jaraguá do Sul ([[2026-12-18-fiscalizacao-obras-jaragua]]): gestão fiscal em teste para substituir a fiscalização de obras; prazos de chamados descumpridos (20 de 50 pendentes; duas notificações do cliente); aquisição gradual prevista até 2030; Quasar pediu início antecipado da implantação da nova versão; Talita pediu que aguardem o ambiente de testes. Giuliano agenda Lucas + Wellington.
+- 15/12: Criciúma (Alvarás) com versão em homologação desde 14/12, aguarda aceite da prefeitura. 14/12: previsão dos 14 municípios de SC pedida a Gean e Adonis.

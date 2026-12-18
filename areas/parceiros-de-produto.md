@@ -4,7 +4,7 @@ title: Programa de Parceiros de Produto
 aliases: [Parceiros de Produto, produtos de parceiros]
 tags: [parceiro-produto]
 status: ativo
-atualizado: 2026-12-11
+atualizado: 2026-12-18
 ---
 # Parceiros de Produto
 - Canais busca SaaS de terceiros para o portfólio (23 produtos na betha.store). Argumento: capilaridade, força de vendas e receita da Betha, sem o parceiro investir em time.
@@ -77,3 +77,25 @@ atualizado: 2026-12-11
 - [ ] Giuliano: falar com a Talita sobre LR e prazo dos parceiros
 - [ ] Responder Ezequiel/Ramon sobre SaltCode × Beth (até 21/12)
 - [ ] Responder Rafael Cruz sobre a PontoGov
+
+## Atualização 18/12/2026
+- **[[quasar]] — Projeto Cicero aprovado**: 17/12 o CEO aprovou o TA fora do padrão (Betha vende 70% Quasar / 30% Betha; revenda vende 50/10/40; novos produtos); aprovação anexada ao JUR-4412. ⚠️ Contradição: revenda vendendo produto de parceiro × fim do modelo tríade (23/11) × diretriz de 14/12 (90% do líquido ao fabricante, 10% à Betha). **Jaraguá do Sul** ([[2026-12-18-fiscalizacao-obras-jaragua]]): gestão fiscal da Quasar em teste para substituir a fiscalização de obras; 20 de 50 chamados pendentes, duas notificações do cliente; aquisição gradual da Quasar prevista até 2030; Quasar aguarda o ambiente de testes. **Criciúma** (Alvarás): versão para homologação desde 14/12; Marcos Bergamaschi (Serviços) busca o aceite da prefeitura (17/12). **14 municípios de SC**: 14/12 Juliana dos Reis pediu previsão a Gean e Adonis; General Carneiro e Frei Rogério ficam para 2027.
+- **Fluxo de produtos de parceiro** ([[2026-12-15-produtos-parceiro-fluxo]]): **não levar ao Comercial antes da adequação mínima**; materiais e divulgação em fev/2027; kit do executivo e central de produtos parceiros.
+- **Adequação**: 14/12 [[fabio-canabarro]] enviou à Aderência os ajustes (prazo 31/12; quem não se adequar terá a comercialização bloqueada no CRM). Nomes no CRM (14–17/12): GeoSimples → Geoprocessamento (e Lite); Legisoft → Legislativo Enterprise; Talita sugere Virtualiza = Legislativo Enterprise e Nuvem Legislativa = "Legislação", com trava por habitantes na tabela. (Fabio associa Legisoft e Talita associa Virtualiza ao "Enterprise": a confirmar.)
+- **[[senhasegura]]** (14–15/12): nova PoC interna e piloto em 1–2 municípios (Lages, Formiga) antes de decidir entre parceria de produto e integração à plataforma ([[2026-12-14-segura-alinhamento-tecnologia]], [[2026-12-15-segura-demo-formiga]]).
+- **[[pontogov]]**: 14/12 Giuliano respondeu ao Rafael Cruz: são funcionalidades, não módulos; levar ao desenvolvimento; PontoGov é concorrente na linha Pessoal.
+- **[[maia]]**: 15/12 Giuliano propôs à [[paloma]] piloto interno com o Marketing (amplificação, escuta digital, inteligência estratégica). Resposta: sem registro.
+- **[[hub-licitacoes]] (JUR-4505)**: 18/12 Jurídico alerta: empresa constituída em out/2026 (due diligence insuficiente), equipe técnica PJ sem identificação (risco trabalhista subsidiário), documentos pendentes (certidões MP/MPF, FGTS, código de ética; sócios). **Decisão do Giuliano pendente.**
+- **JUR-3812** (Inovação): 15/12 Jurídico pede evidência da concordância do CEO com a cláusula de habitantes (segmentação); minuta padrão alterada recentemente; 16/12: diretriz é seguir o padrão; fora dele, deliberação do CEO.
+- **NDA (JUR-4341)**: 16/12 modelo padrão atualizado; usar **sem alteração** pela área; due diligence prévia segue por chamado.
+- **Link Tecnologia (JUR-4076)**: contrato encerrado em 11/12; Jurídico propõe novo contrato na minuta atualizada em vez do 2º TA; 16/12 chamado encerrado, pedir novo chamado.
+- **JUR-4252** (MVP em município cliente): 16/12 Jurídico pede retorno do Giuliano sobre a minuta.
+- **Novos contatos**: IncluIA (educação especial; 15/12 encaminhado ao Giuliano para 1ª análise); Serviços Rurais (22/12) e Nuvem Legislativa (23/12) com apresentação agendada.
+- **Demonstrações 2026** (Juliana dos Reis, 15/12): 127 demonstrações de março a dezembro, 13 soluções avançadas/implantadas, 15 treinamentos comerciais (só o que passou pelo controle dela).
+- **Capinzal (SporTI)**: projeto iniciado em 25/11 sem avanço; Talita cobra o Portfólio (Jeferson da Silva aponta falta de handover comercial e de fluxo no onboarding); novo onboarding de parceiros em desenho para 2027.
+- [ ] Decidir sobre a HUB (alertas do JUR-4505)
+- [ ] JUR-3812: anexar evidência do CEO
+- [ ] JUR-4252: retorno sobre a minuta
+- [ ] Link Tecnologia: abrir chamado do novo contrato
+- [ ] Agendar Lucas (Quasar) + Wellington
+- [ ] Analisar IncluIA
